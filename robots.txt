@@ -1,0 +1,7 @@
+# STROZZI | site da consultoria
+# Atenção: no GitHub Pages de projeto (julianostrozzi.github.io/consultoria/), os buscadores só leem o robots.txt
+# da raiz do domínio. Este arquivo passa a valer de verdade quando o site tiver domínio próprio.
+User-agent: *
+Allow: /
+
+Sitemap: https://julianostrozzi.github.io/consultoria/sitemap.xml
