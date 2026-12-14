@@ -13,6 +13,7 @@ Gerado em 14/12/2026. Carrosséis em PNG 1080x1350 (4:5), stories-pergunta em PN
 - **Cores:** layout e textos usam só a paleta. Nas ilustrações 3D, luz e sombra criam tons mais claros e mais escuros das mesmas cores. Nenhum elemento sai da paleta.
 - **Logo:** usei os arquivos oficiais do site (logo-branco.svg e z-branco.svg). Nenhum lettering foi recriado com fonte.
 - **Narração:** voz masculina pt-BR-AntonioNeural, a mesma da série Erro 0X.
+- **Trilha dos reels:** música original composta para a série (lo-fi calmo, 92 BPM), sem samples de terceiros, então sem risco de direitos autorais. Fica cerca de 10 dB abaixo da voz, abaixa sozinha quando a narração fala e some no fim do vídeo.
 
 ## Calendário
 
