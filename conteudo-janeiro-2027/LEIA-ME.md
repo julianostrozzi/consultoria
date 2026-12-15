@@ -9,11 +9,12 @@ Gerado em 14/12/2026. Carrosséis em PNG 1080x1350 (4:5), stories-pergunta em PN
 - **Carrossel 17, lâmina 08 (antes × depois):** o exemplo da garrafa térmica é inventado e está marcado como EXEMPLO.
 - **Carrossel 15:** os preços batem com o site hoje (R$ 340 / R$ 170/h / R$ 765/mês). Conferir de novo antes de 15/01.
 - **Carrossel 12, sinal 02:** o dado de 59,2% está com a fonte na lâmina (Sebrae).
-- **Reel Conta rápida 01:** todos os valores estão marcados como exemplo (tarifa R$ 14, frete R$ 15, embalagem R$ 3, imposto R$ 6, custo R$ 45, sobra R$ 17). O reel 04 usa 14h como horário de exemplo.
+- **Reel Ajuste rápido 01:** todos os valores estão marcados como exemplo (tarifa R$ 14, frete R$ 15, embalagem R$ 3, imposto R$ 6, custo R$ 45, sobra R$ 17). O reel 04 usa 14h como horário de exemplo.
 - **Cores:** layout e textos usam só a paleta. Nas ilustrações 3D, luz e sombra criam tons mais claros e mais escuros das mesmas cores. Nenhum elemento sai da paleta.
 - **Logo:** usei os arquivos oficiais do site (logo-branco.svg e z-branco.svg). Nenhum lettering foi recriado com fonte.
 - **Narração:** voz masculina pt-BR-AntonioNeural, a mesma da série Erro 0X.
 - **Trilha dos reels:** música original composta para a série (lo-fi calmo, 92 BPM), sem samples de terceiros, então sem risco de direitos autorais. Fica cerca de 10 dB abaixo da voz, abaixa sozinha quando a narração fala e some no fim do vídeo.
+- **Nome da série de reels:** "Ajuste rápido" (antes "Conta rápida"), decidido em 15/12. A narração não cita o nome da série; a palavra "conta" no reel 01 é a palavra do comentário.
 
 ## Calendário
 
@@ -31,10 +32,10 @@ Gerado em 14/12/2026. Carrosséis em PNG 1080x1350 (4:5), stories-pergunta em PN
 | seg 25/01 12h | Carrossel 19 | CARNAVAL |
 | qua 27/01 12h | Carrossel 20 | RESPOSTA |
 | sex 29/01 12h | Carrossel 21 | PLANO |
-| ter 19/01 19h | Reel Conta rápida 01 | CONTA |
-| qui 21/01 19h | Reel Conta rápida 02 | REPUTAÇÃO |
-| ter 26/01 19h | Reel Conta rápida 03 | TÍTULO |
-| qui 28/01 19h | Reel Conta rápida 04 | PRAZO |
+| ter 19/01 19h | Reel Ajuste rápido 01 | CONTA |
+| qui 21/01 19h | Reel Ajuste rápido 02 | REPUTAÇÃO |
+| ter 26/01 19h | Reel Ajuste rápido 03 | TÍTULO |
+| qui 28/01 19h | Reel Ajuste rápido 04 | PRAZO |
 
 ## Carrossel 10 · seg 04/01 · PASSO
 
@@ -251,9 +252,9 @@ Pasta: carrossel-21-plano/
 
 **Story-pergunta (12h10):** "Fevereiro é o mês de tirar a loja do papel?" · É agora × Ainda não (arquivo story-pergunta.png)
 
-## Reel Conta rápida 01 · ter 19/01 · CONTA
+## Reel Ajuste rápido 01 · ter 19/01 · CONTA
 
-Arquivos: reels/reel-conta-rapida-01-*.mp4, -capa.png, -legenda.txt
+Arquivos: reels/reel-ajuste-rapido-01-*.mp4, -capa.png, -legenda.txt
 
 Narração:
 1. Você vendeu um produto por cem reais no marketplace. Quanto sobra para você?
@@ -264,9 +265,9 @@ Narração:
 
 **Legenda:** Vendeu por R$ 100. Quanto fica com você? Fiz a conta em camadas, com valores de exemplo: tarifa do canal, frete, embalagem, imposto e custo do produto. Quem faz a conta antes define o preço. Quem não faz descobre no fim do mês. Comente CONTA e eu te mando o convite para uma conversa gratuita de 15 minutos. #precificacao #mercadolivre #shopee #ecommerce #pequenasempresas
 
-## Reel Conta rápida 02 · qui 21/01 · REPUTAÇÃO
+## Reel Ajuste rápido 02 · qui 21/01 · REPUTAÇÃO
 
-Arquivos: reels/reel-conta-rapida-02-*.mp4, -capa.png, -legenda.txt
+Arquivos: reels/reel-ajuste-rapido-02-*.mp4, -capa.png, -legenda.txt
 
 Narração:
 1. Sua nota de reputação não cai por azar.
@@ -277,9 +278,9 @@ Narração:
 
 **Legenda:** Sua nota não cai por azar. Atraso de postagem, cancelamento e pergunta sem resposta derrubam. Prazo cumprido, resposta rápida e descrição que evita devolução levantam. Reputação é rotina, não sorte. Comente REPUTAÇÃO e vamos conversar 15 minutos sobre a sua loja, sem custo. #reputacao #mercadolivre #shopee #ecommerce #vendasonline
 
-## Reel Conta rápida 03 · ter 26/01 · TÍTULO
+## Reel Ajuste rápido 03 · ter 26/01 · TÍTULO
 
-Arquivos: reels/reel-conta-rapida-03-*.mp4, -capa.png, -legenda.txt
+Arquivos: reels/reel-ajuste-rapido-03-*.mp4, -capa.png, -legenda.txt
 
 Narração:
 1. Olha este título: garrafa linda, promoção imperdível. Quem procura uma garrafa não digita isso.
@@ -290,9 +291,9 @@ Narração:
 
 **Legenda:** O cliente não procura a sua marca, procura o produto. Um bom título junta produto + característica + uso, nas palavras de quem busca. Revise o título dos seus anúncios hoje. Comente TÍTULO e vamos conversar 15 minutos sobre os seus anúncios, sem custo. #tituloanuncio #mercadolivre #shopee #ecommerce #anuncios
 
-## Reel Conta rápida 04 · qui 28/01 · PRAZO
+## Reel Ajuste rápido 04 · qui 28/01 · PRAZO
 
-Arquivos: reels/reel-conta-rapida-04-*.mp4, -capa.png, -legenda.txt
+Arquivos: reels/reel-ajuste-rapido-04-*.mp4, -capa.png, -legenda.txt
 
 Narração:
 1. Vendeu hoje. Postou quando?
