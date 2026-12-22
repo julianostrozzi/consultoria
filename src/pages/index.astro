@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Triagem from '../components/Triagem.astro';
+import Metodo from '../components/Metodo.astro';
+import Pacotes from '../components/Pacotes.astro';
+import Prova from '../components/Prova.astro';
+import Manifesto from '../components/Manifesto.astro';
+import Pensamento from '../components/Pensamento.astro';
+import Sobre from '../components/Sobre.astro';
+import Agendar from '../components/Agendar.astro';
+import Faq from '../components/Faq.astro';
+import CtaFinal from '../components/CtaFinal.astro';
+import Rodape from '../components/Rodape.astro';
+---
+<Base>
+  <Header />
+  <main id="conteudo">
+    <Hero />
+    <Triagem />
+    <Metodo />
+    <Pacotes />
+    <Prova />
+    <Manifesto />
+    <Pensamento />
+    <Sobre />
+    <Agendar />
+    <Faq />
+    <CtaFinal />
+  </main>
+  <Rodape />
+</Base>
+<script>
+  import '../scripts/triagem';
+  import '../scripts/interacoes';
+  import '../scripts/medicao';
+  import '../scripts/terceiros';
+</script>
