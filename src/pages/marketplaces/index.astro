@@ -1,0 +1,108 @@
+---
+import PaginaHub from '../../components/PaginaHub.astro';
+import type { DadosPaginaHub } from '../../dados/paginas';
+
+const dados: DadosPaginaHub = {
+  caminho: 'marketplaces/',
+  secao: 'marketplaces',
+  secaoRotulo: 'Marketplaces',
+  tituloSeo: 'Consultoria para vender em marketplaces | STROZZI',
+  descricaoSeo:
+    'Consultoria para vender no Mercado Livre, na Shopee, na Amazon, no Magalu, na Americanas e na loja própria, com estrutura, rotina e indicador.',
+  eyebrow: 'Marketplaces',
+  h1: 'Consultoria para vender em marketplaces, canal a canal',
+  lead: 'Cada marketplace tem busca, regra, custo e cliente próprios. Copiar a mesma estratégia para todos costuma dar errado. Aqui você encontra como funciona cada canal, os erros comuns e o que a STROZZI faz na prática.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página de marketplaces e quero agendar a conversa gratuita de 15 minutos.',
+  cartoesTitulo: 'Escolha o canal',
+  cartoes: [
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Mercado Livre',
+      texto:
+        'Busca, reputação, perguntas respondidas rápido, envio no prazo e preço com a conta do canal fechando.',
+      caminho: 'marketplaces/mercado-livre/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Shopee',
+      texto:
+        'Preço, chat rápido, variações claras e postagem no prazo, sem entrar na guerra de desconto sem conta.',
+      caminho: 'marketplaces/shopee/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Amazon',
+      texto:
+        'Cadastro completo, oferta em destaque, logística e saúde da conta acompanhadas de perto.',
+      caminho: 'marketplaces/amazon/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Magalu',
+      texto:
+        'A vitrine de uma marca forte do varejo, com cadastro, prazo e reputação no padrão que o cliente espera.',
+      caminho: 'marketplaces/magalu/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Americanas',
+      texto:
+        'Mais um canal para reduzir a dependência de uma única vitrine, com cadastro e rotina bem feitos.',
+      caminho: 'marketplaces/americanas/',
+    },
+    {
+      rotulo: 'Canal próprio',
+      titulo: 'Loja própria',
+      texto:
+        'Sua marca, suas regras e sua base de clientes, integrada aos marketplaces com estoque centralizado.',
+      caminho: 'marketplaces/loja-propria/',
+    },
+  ],
+  escolhaTitulo: 'Como escolher o próximo canal',
+  escolha: [
+    {
+      titulo: 'Comece onde há procura',
+      texto:
+        'O primeiro canal deve ser aquele em que o seu cliente já procura o seu produto e em que o preço fecha com taxa e envio na conta. Nem sempre é o maior canal.',
+    },
+    {
+      titulo: 'Um canal bem feito por vez',
+      texto:
+        'Abrir vários marketplaces ao mesmo tempo, sem rotina, gera cancelamento e reputação ruim em todos. Estruture um, estabilize a rotina e depois some o próximo.',
+    },
+    {
+      titulo: 'Centralize estoque e pedidos',
+      texto:
+        'Com Bling, Tiny ou hub de integração, catálogo, estoque e pedidos ficam em um lugar só. É o que permite crescer de canal sem crescer o retrabalho.',
+    },
+  ],
+  faqTitulo: 'Perguntas sobre marketplaces',
+  faq: [
+    {
+      pergunta: 'Em quais canais você atua?',
+      resposta:
+        'Mercado Livre, Amazon, Shopee, Magalu, Americanas e loja virtual própria, com integração por Bling, Tiny, hubs, ERP e CRM.',
+    },
+    {
+      pergunta: 'Quanto custa vender em marketplace?',
+      resposta:
+        'Cada canal cobra taxa de venda por pedido e tem custos próprios de envio e logística. As tabelas mudam com o tempo, então confira a tabela vigente de cada canal e monte o preço com todos os custos antes de anunciar.',
+    },
+    {
+      pergunta: 'Você garante vendas nos marketplaces?',
+      resposta:
+        'Não prometo resultado. Meu trabalho é estrutura, rotina e indicador: anúncio que aparece na busca, preço com a conta certa, envio no prazo e reputação cuidada, para você decidir com números.',
+    },
+  ],
+  outroHub: {
+    rotulo: 'Serviços',
+    titulo: 'páginas de cada serviço',
+    texto: 'Diagnóstico Express, Setup de e-commerce e acompanhamento.',
+    caminho: 'servicos/',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento, em qualquer canal. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento e te dizer qual marketplace faz sentido primeiro.',
+};
+---
+<PaginaHub dados={dados} />

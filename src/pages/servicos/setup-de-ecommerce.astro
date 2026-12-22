@@ -1,0 +1,175 @@
+---
+import PaginaInterna from '../../components/PaginaInterna.astro';
+import type { DadosPaginaInterna } from '../../dados/paginas';
+
+const dados: DadosPaginaInterna = {
+  caminho: 'servicos/setup-de-ecommerce/',
+  secao: 'servicos',
+  secaoRotulo: 'Serviços',
+  nomeCurto: 'Setup de e-commerce',
+  tituloSeo: 'Setup de e-commerce: loja e marketplaces | STROZZI',
+  descricaoSeo:
+    'Setup de e-commerce para pequenas e médias empresas: loja virtual e marketplaces estruturados e integrados, em plano típico de 30 dias. Valor sob consulta.',
+  eyebrow: 'Serviço · Estrutura da operação',
+  h1: 'Setup de e-commerce: sua operação pronta para vender',
+  lead: 'Projeto com começo, meio e fim para deixar a sua operação de pé: loja virtual, marketplaces, catálogo, pagamento, envio e sistema conversando entre si. No Setup Completo, o plano típico é de 30 dias.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página do Setup de e-commerce e quero agendar a conversa gratuita de 15 minutos.',
+  contextoTitulo: 'Setup Parcial ou Setup Completo',
+  contexto: [
+    'O Setup é o projeto que estrutura a sua operação de e-commerce. Ele tem duas formas. O <b>Setup Parcial</b> atende quem já começou e precisa ajustar ou concluir um canal, seja a loja virtual ou um marketplace, sem refazer o que já funciona. O <b>Setup Completo</b> vale para quem ainda não tem loja nem anúncios: cria a loja do zero e integra aos marketplaces definidos no diagnóstico.',
+    'Nos dois casos, o trabalho segue o mesmo método: diagnosticar, estruturar, lançar e otimizar. A diferença é o tamanho do ponto de partida. Quem já vende não precisa começar do zero, e quem começa do zero não deve pular a estrutura para ir direto ao anúncio.',
+    'O valor é sob consulta porque depende do tamanho da operação: número de canais, tamanho do catálogo, integrações com o sistema que você já usa e prazo. Na conversa de 15 minutos eu já te digo a ordem de grandeza do seu caso; o valor fechado vem depois do diagnóstico, com escopo escrito.',
+  ],
+  paraQuemTitulo: 'Para quem faz sentido',
+  paraQuem: [
+    {
+      titulo: 'Começando do zero',
+      texto:
+        'Você tem produtos e quer vender online, mas ainda não tem loja, anúncios nem rotina. O Setup Completo deixa a operação pronta em um plano típico de 30 dias.',
+    },
+    {
+      titulo: 'Um canal travado',
+      texto:
+        'Você já vende em algum lugar, mas um canal está mal configurado, com cadastro fraco ou integração quebrada. O Setup Parcial ajusta esse canal sem mexer no resto.',
+    },
+    {
+      titulo: 'Operação espalhada',
+      texto:
+        'Loja, marketplaces e estoque vivem separados e você atualiza tudo na mão. O Setup centraliza catálogo, estoque e pedidos no sistema, com Bling, Tiny ou hub de integração.',
+    },
+  ],
+  comoFuncionaTitulo: 'Como funciona na prática',
+  comoFuncionaLead:
+    'O Setup Completo segue um plano típico de 30 dias. Em projetos menores, as semanas do meio se comprimem. Você acompanha cada etapa sem precisar virar especialista em cada canal.',
+  passos: [
+    {
+      titulo: 'Diagnosticar',
+      texto:
+        'Entendo seus produtos, seu público, seus canais e o momento do negócio. Briefing, metas e plano de ação, antes de qualquer investimento maior. A entrega é o plano aprovado por você.',
+      quando: 'Semana 1',
+    },
+    {
+      titulo: 'Estruturar',
+      texto:
+        'Loja, categorias, meios de pagamento e envio configurados. Catálogo, estoque e pedidos centralizados no sistema que você já usa, ou no que fizer sentido adotar.',
+      quando: 'Semana 2',
+    },
+    {
+      titulo: 'Lançar',
+      texto:
+        'Cadastro de produtos, integração com os marketplaces, revisão final e treinamento. Anúncio com título, foto e ficha pensados para ser encontrado e converter.',
+      quando: 'Semanas 3 e 4',
+    },
+    {
+      titulo: 'Otimizar',
+      texto:
+        'Depois do lançamento, ajusto anúncios e rotina com base nas vendas e nos indicadores, no acompanhamento mensal ou por hora. Decisão com número, não no feeling.',
+      quando: 'Depois do lançamento',
+    },
+  ],
+  errosTitulo: 'Erros comuns de quem estrutura sozinho',
+  erros: [
+    {
+      titulo: 'Abrir todos os canais de uma vez',
+      texto:
+        'Entrar em vários marketplaces ao mesmo tempo, sem rotina para nenhum. Melhor um canal bem feito, com processo, do que cinco canais abandonados.',
+    },
+    {
+      titulo: 'Cadastrar produto sem ficha completa',
+      texto:
+        'Título genérico, foto fraca e atributos vazios. O anúncio não aparece na busca do canal e, quando aparece, não responde a dúvida de quem compra.',
+    },
+    {
+      titulo: 'Estoque separado por canal',
+      texto:
+        'Cada vitrine com uma planilha própria. A primeira venda duplicada vira cancelamento, e cancelamento pesa na reputação da conta.',
+    },
+    {
+      titulo: 'Preço copiado da loja física',
+      texto:
+        'O mesmo preço do balcão, sem somar taxa de venda, custo de envio e embalagem. Confira a tabela vigente de cada canal antes de precificar.',
+    },
+    {
+      titulo: 'Políticas pensadas depois',
+      texto:
+        'Troca, devolução e prazo de envio definidos só quando o primeiro problema aparece. Política clara desde o lançamento evita atrito e reclamação.',
+    },
+    {
+      titulo: 'Lançar sem rotina de pós-venda',
+      texto:
+        'Pergunta sem resposta, pedido atrasado e avaliação ignorada. A operação vende uma vez e perde a reputação que traria a próxima venda.',
+    },
+  ],
+  strozziTitulo: 'O que entra no Setup',
+  strozziTexto:
+    'Sou Juliano Strozzi, consultor de e-commerce com mais de 10 anos estruturando operações do zero e mais de 800 anúncios gerenciados. Trabalho com Mercado Livre, Amazon, Shopee, Magalu, Americanas e loja própria, e com Bling, Tiny, hubs de integração, ERP e CRM.',
+  strozziItens: [
+    'Diagnóstico inicial e plano de ação aprovado por você',
+    'Configuração de loja virtual ou marketplace, conforme o escopo',
+    'Layout e categorias da loja, meios de pagamento e envio',
+    'Cadastro inicial de até 25 produtos no Setup Completo',
+    'Integração com os marketplaces definidos no diagnóstico',
+    'Revisão de cadastros e políticas, com treinamento no lançamento',
+  ],
+  preco: {
+    rotulo: 'valor',
+    valor: 'Sob consulta',
+    nota: 'O valor depende do número de canais, do tamanho do catálogo, das integrações e do prazo. Na conversa gratuita de 15 minutos eu te digo a ordem de grandeza; o valor fechado vem com escopo escrito, com o que está incluído e o que está fora.',
+  },
+  faqTitulo: 'Perguntas sobre o Setup de e-commerce',
+  faq: [
+    {
+      pergunta: 'Qual a diferença entre Setup Parcial e Setup Completo?',
+      resposta:
+        'O Setup Parcial atende quem já começou e precisa ajustar ou concluir um canal, loja ou marketplace. O Setup Completo vale mais a pena para quem ainda não tem loja nem anúncios: cria a loja do zero e integra aos marketplaces.',
+    },
+    {
+      pergunta: 'Quanto tempo leva para a operação ficar pronta?',
+      resposta:
+        'O Setup Completo segue um plano típico de 30 dias: diagnóstico, estrutura, catálogo e canais, e lançamento. Em projetos menores, as semanas do meio se comprimem. Quando as vendas começam depende do seu produto, do preço e do canal.',
+    },
+    {
+      pergunta: 'Preciso trocar o sistema que já uso?',
+      resposta:
+        'Não precisa. Trabalho com Bling, Tiny, hubs de integração, ERP e CRM, entre outros sistemas, e começo pelo que você já usa. A troca só entra na conversa se o sistema atual travar a operação.',
+    },
+    {
+      pergunta: 'Por que o Setup não tem preço fechado na página?',
+      resposta:
+        'Porque o valor depende do tamanho da operação, e orçamento sério não se faz sem olhar. Número de canais, tamanho do catálogo, integrações e prazo movem o valor. Não prometo resultado: prometo escopo escrito e estrutura para você decidir com números.',
+    },
+  ],
+  relacionados: [
+    {
+      rotulo: 'Serviço',
+      titulo: 'Diagnóstico Express',
+      texto:
+        'Antes do Setup, duas horas de análise para definir canal, catálogo inicial e ordem de prioridade.',
+      caminho: 'servicos/diagnostico-express/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Loja virtual própria',
+      texto:
+        'O que muda quando a vitrine é sua: plataforma, pagamento, envio e integração com os marketplaces.',
+      caminho: 'marketplaces/loja-propria/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender na Shopee',
+      texto:
+        'Como funciona vender na Shopee, os erros comuns do canal e o que a STROZZI faz na prática.',
+      caminho: 'marketplaces/shopee/',
+    },
+  ],
+  servicoSchema: {
+    nome: 'Setup de e-commerce',
+    descricao:
+      'Estruturação da operação de e-commerce: loja virtual e marketplaces configurados e integrados, em plano típico de 30 dias no Setup Completo.',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento e te dizer se o seu caso é Parcial, Completo ou nenhum dos dois.',
+};
+---
+<PaginaInterna dados={dados} />

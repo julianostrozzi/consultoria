@@ -1,0 +1,183 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from './Header.astro';
+import CtaFinal from './CtaFinal.astro';
+import Rodape from './Rodape.astro';
+import {
+  AGENDA_URL,
+  BASE,
+  SITE_URL,
+  linkInterno,
+  linkWhats,
+  type DadosPaginaHub,
+} from '../dados/paginas';
+
+interface Props {
+  dados: DadosPaginaHub;
+}
+const { dados } = Astro.props;
+const whats = linkWhats(dados.mensagemWhats);
+const urlPagina = `${SITE_URL}${dados.caminho}`;
+
+const dadosEstruturados = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE_URL}#organizacao`,
+      name: 'STROZZI',
+      alternateName: 'STROZZI Gestão Estratégica de E-commerce',
+      url: SITE_URL,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${SITE_URL}apple-touch-icon.png`,
+        width: 180,
+        height: 180,
+      },
+      slogan: 'Estratégia, operação e crescimento para o seu e-commerce.',
+      founder: {
+        '@type': 'Person',
+        '@id': `${SITE_URL}#juliano`,
+        name: 'Juliano Strozzi',
+        jobTitle: 'Fundador e consultor de e-commerce',
+      },
+      contactPoint: {
+        '@type': 'ContactPoint',
+        telephone: '+55-27-99269-3208',
+        contactType: 'customer service',
+        url: 'https://wa.me/5527992693208',
+        areaServed: 'BR',
+        availableLanguage: 'pt-BR',
+      },
+      sameAs: [
+        'https://www.instagram.com/strozzi.ecommerce/',
+        'https://www.facebook.com/profile.php?id=61596846504390',
+      ],
+    },
+    {
+      '@type': 'CollectionPage',
+      '@id': `${urlPagina}#pagina`,
+      url: urlPagina,
+      name: dados.tituloSeo,
+      description: dados.descricaoSeo,
+      inLanguage: 'pt-BR',
+      isPartOf: { '@id': `${SITE_URL}#site` },
+      breadcrumb: { '@id': `${urlPagina}#trilha` },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: dados.cartoes.map((cartao, indice) => ({
+          '@type': 'ListItem',
+          position: indice + 1,
+          name: cartao.titulo,
+          url: `${SITE_URL}${cartao.caminho}`,
+        })),
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${urlPagina}#trilha`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Início', item: SITE_URL },
+        { '@type': 'ListItem', position: 2, name: dados.secaoRotulo, item: urlPagina },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${urlPagina}#perguntas`,
+      inLanguage: 'pt-BR',
+      mainEntity: dados.faq.map((item) => ({
+        '@type': 'Question',
+        name: item.pergunta,
+        acceptedAnswer: { '@type': 'Answer', text: item.resposta },
+      })),
+    },
+  ],
+};
+---
+<Base
+  titulo={dados.tituloSeo}
+  descricao={dados.descricaoSeo}
+  caminho={dados.caminho}
+  ogDescricao={dados.descricaoSeo}
+  twitterDescricao={dados.descricaoSeo}
+  prefixo={BASE}
+  preloadFoto={false}
+  dadosEstruturados={dadosEstruturados}
+>
+  <Header prefixo={BASE} raiz={BASE} whatsHref={whats} secaoAtual={dados.secao} />
+  <main id="conteudo">
+    <section class="p-hero on-dark">
+      <div class="in">
+        <nav class="trilha" aria-label="Trilha de navegação">
+          <a href={BASE}>Início</a><span aria-hidden="true">/</span><span aria-current="page">{dados.secaoRotulo}</span>
+        </nav>
+        <p class="eyebrow">{dados.eyebrow}</p>
+        <h1>{dados.h1}</h1>
+        <p class="lead">{dados.lead}</p>
+        <div class="ctas">
+          <a class="btn" href={AGENDA_URL} target="_blank" rel="noopener">Agendar conversa gratuita de 15 min<span class="sr"> (abre em nova aba)</span></a>
+          <a class="link" href={whats} target="_blank" rel="noopener">Prefere o WhatsApp? Chama aqui<span class="sr"> (abre em nova aba)</span></a>
+        </div>
+        <p class="micro">Primeira conversa de 15 minutos, sem custo. Você conta o momento do seu negócio; eu indico o caminho.</p>
+        <p class="proof"><b>10+ anos</b> de e-commerce e marketplaces · <b>800+ anúncios</b> gerenciados · <b>5 marketplaces</b> + loja própria</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="in">
+        <div class="head rv">
+          <p class="eyebrow">{dados.secaoRotulo}</p>
+          <h2>{dados.cartoesTitulo}</h2>
+        </div>
+        <div class="think">
+          {dados.cartoes.map((cartao) => (
+            <article class="tk rv">
+              <p class="k">{cartao.rotulo}</p>
+              <h3>{cartao.titulo}</h3>
+              <p>{cartao.texto}</p>
+              <a class="link" href={linkInterno(cartao.caminho)}>Ver a página</a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <div class="head rv">
+          <p class="eyebrow">Como escolher</p>
+          <h2>{dados.escolhaTitulo}</h2>
+        </div>
+        <div class="paths">
+          {dados.escolha.map((cartao) => (
+            <article class="path rv"><h3>{cartao.titulo}</h3><p>{cartao.texto}</p></article>
+          ))}
+        </div>
+        <p class="pack-close">Não sabe por onde começar? <a class="link" href={AGENDA_URL} target="_blank" rel="noopener">Agende a conversa de 15 minutos<span class="sr"> (abre em nova aba)</span></a> e eu indico o caminho. Veja também: <a class="link" href={linkInterno(dados.outroHub.caminho)}>{dados.outroHub.titulo}</a>.</p>
+      </div>
+    </section>
+
+    <section class="band" id="perguntas">
+      <div class="in">
+        <div class="head rv">
+          <p class="eyebrow">Perguntas</p>
+          <h2>{dados.faqTitulo}</h2>
+        </div>
+        <div class="faq">
+          {dados.faq.map((item) => (
+            <details><summary>{item.pergunta}</summary><p>{item.resposta}</p></details>
+          ))}
+        </div>
+        <p class="faq-close">Ficou outra dúvida? <a class="link" href={whats} target="_blank" rel="noopener">Chama no WhatsApp<span class="sr"> (abre em nova aba)</span></a> e pergunta direto.</p>
+      </div>
+    </section>
+
+    <CtaFinal prefixo={BASE} whatsHref={whats} texto={dados.ctaTexto} />
+  </main>
+  <Rodape prefixo={BASE} raiz={BASE} whatsHref={whats} />
+</Base>
+<script>
+  import '../scripts/interacoes';
+  import '../scripts/medicao';
+  import '../scripts/terceiros';
+</script>

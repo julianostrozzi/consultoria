@@ -1,0 +1,177 @@
+---
+import PaginaInterna from '../../components/PaginaInterna.astro';
+import type { DadosPaginaInterna } from '../../dados/paginas';
+
+const dados: DadosPaginaInterna = {
+  caminho: 'servicos/acompanhamento-e-consultoria/',
+  secao: 'servicos',
+  secaoRotulo: 'Serviços',
+  nomeCurto: 'Acompanhamento e consultoria',
+  tituloSeo: 'Consultoria de e-commerce mensal e por hora | STROZZI',
+  descricaoSeo:
+    'Consultoria de e-commerce por hora a partir de R$ 170/h e acompanhamento mensal a partir de R$ 765/mês, com rotina, indicador e otimização de anúncios.',
+  eyebrow: 'Serviço · Depois da estrutura',
+  h1: 'Consultoria de e-commerce para a rotina não travar',
+  lead: 'Para quem já tem estrutura e precisa de apoio contínuo: consultoria por hora para a dúvida pontual, acompanhamento mensal para rotina e indicador, e operação de marketplaces para quem não tem tempo de cuidar dos canais.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página de acompanhamento e consultoria e quero agendar a conversa gratuita de 15 minutos.',
+  contextoTitulo: 'Três formas de apoio contínuo',
+  contexto: [
+    'A <b>consultoria por hora</b> é o apoio pontual, na hora em que a dúvida aparece: um anúncio que não converte, um problema de integração, uma decisão de preço ou de canal. Você compra o tempo, usa quando precisa e decide com a conta na mesa.',
+    'O <b>acompanhamento mensal</b> é rotina e indicador todo mês, com você executando e eu orientando. São até cinco horas por mês de suporte contínuo para olhar vendas por canal e categoria, conversão e reputação, e definir a prioridade do mês seguinte.',
+    'A <b>operação de marketplaces</b> é para quem já vende, mas não tem tempo de cuidar das lojas. Nesse formato eu executo a rotina de até dois canais, três vezes por semana, com plano do mês e relatório escrito. O prazo mínimo é de três meses, porque rotina boa não se mede em uma semana.',
+  ],
+  paraQuemTitulo: 'Para quem faz sentido',
+  paraQuem: [
+    {
+      titulo: 'Já vendo e quero melhorar',
+      texto:
+        'A operação existe, mas anúncio, preço e rotina precisam de ajuste fino com acompanhamento de indicador, sem contratar uma equipe inteira.',
+    },
+    {
+      titulo: 'Falta tempo para cuidar',
+      texto:
+        'Você toca o negócio inteiro e os canais ficam para depois. Pergunta sem resposta e pedido atrasado custam reputação. A operação de marketplaces assume essa rotina.',
+    },
+    {
+      titulo: 'Decisão importante na mesa',
+      texto:
+        'Abrir um canal novo, trocar de sistema, rever a tabela de preços. A consultoria por hora coloca número e experiência na decisão antes do gasto.',
+    },
+  ],
+  comoFuncionaTitulo: 'Como funciona na prática',
+  comoFuncionaLead:
+    'O formato muda conforme o seu momento, mas a lógica é a mesma: olhar o indicador, definir a prioridade e executar com rotina.',
+  passos: [
+    {
+      titulo: 'Conversa de 15 minutos',
+      texto:
+        'Sem custo. Você conta como está a operação hoje e eu indico qual formato faz sentido: por hora, mensal ou operação. Se nenhum fizer, eu digo também.',
+      quando: 'Sem custo',
+    },
+    {
+      titulo: 'Leitura dos indicadores',
+      texto:
+        'Olhamos venda por canal e categoria, conversão, reputação e os anúncios que mais pesam no resultado. É esse retrato que define a prioridade, não a urgência do dia.',
+      quando: 'Início',
+    },
+    {
+      titulo: 'Plano do mês',
+      texto:
+        'Com a prioridade definida, montamos o plano: o que ajustar nos anúncios, o que corrigir na rotina e o que testar no canal. Você sabe o que esperar de cada semana.',
+      quando: 'Todo mês',
+    },
+    {
+      titulo: 'Execução e relatório',
+      texto:
+        'No acompanhamento, você executa com a minha orientação. Na operação, eu executo a rotina dos canais e você acompanha o relatório escrito do mês.',
+      quando: 'Rotina',
+    },
+  ],
+  errosTitulo: 'Erros comuns depois que a loja já vende',
+  erros: [
+    {
+      titulo: 'Anúncio parado no tempo',
+      texto:
+        'O anúncio que vendia continua igual enquanto o concorrente melhora foto, título e ficha. Sem revisão periódica, a posição na busca do canal cai aos poucos.',
+    },
+    {
+      titulo: 'Pergunta sem resposta',
+      texto:
+        'Cliente que pergunta e não recebe resposta compra do próximo anúncio. Tempo de resposta também pesa na reputação da conta.',
+    },
+    {
+      titulo: 'Preço nunca revisto',
+      texto:
+        'Taxa do canal, custo de envio e custo do produto mudam, e o preço continua o mesmo. Confira a tabela vigente de cada canal e refaça a conta com frequência.',
+    },
+    {
+      titulo: 'Olhar só o faturamento',
+      texto:
+        'Faturamento sobe e a operação piora por baixo: cancelamento, devolução e reputação caindo. Indicador bom olha o conjunto, por canal e por categoria.',
+    },
+    {
+      titulo: 'Um canal só para sempre',
+      texto:
+        'A operação cresce apoiada em uma única vitrine. Quando a regra do canal muda, não há outro canal pronto para segurar a venda.',
+    },
+    {
+      titulo: 'Fazer tudo sozinho',
+      texto:
+        'O dono cuida de compra, venda, envio, anúncio e pós-venda. A rotina dos canais é sempre a que fica para depois, e é ela que sustenta a reputação.',
+    },
+  ],
+  strozziTitulo: 'O que entra no acompanhamento',
+  strozziTexto:
+    'Sou Juliano Strozzi, consultor de e-commerce com mais de 10 anos de experiência e mais de 800 anúncios gerenciados. No acompanhamento, você fala direto com quem executa, sem camada comercial entre você e o trabalho.',
+  strozziItens: [
+    'Leitura mensal de vendas por canal e categoria, conversão e reputação',
+    'Otimização de anúncios com título, foto e ficha revisados',
+    'Prioridade do mês definida com número, não no feeling',
+    'Apoio em preço, canal novo e integração com Bling, Tiny ou hub',
+    'Na operação: perguntas, avaliações e pedidos com problema cuidados',
+    'Plano do mês e relatório escrito na operação de marketplaces',
+  ],
+  preco: {
+    rotulo: 'acompanhamento mensal a partir de',
+    valor: 'R$ 765/mês',
+    nota: 'Consultoria por hora a partir de R$ 170/h. Acompanhamento mensal a partir de R$ 765/mês, com até cinco horas por mês. Operação de marketplaces sob consulta, com prazo mínimo de três meses.',
+  },
+  faqTitulo: 'Perguntas sobre acompanhamento e consultoria',
+  faq: [
+    {
+      pergunta: 'Qual a diferença entre acompanhamento e operação?',
+      resposta:
+        'No acompanhamento mensal, eu oriento e você executa, com até cinco horas por mês de suporte contínuo. Na operação de marketplaces, eu executo a rotina de até dois canais, três vezes por semana, com plano do mês e relatório escrito.',
+    },
+    {
+      pergunta: 'Posso contratar só algumas horas de consultoria?',
+      resposta:
+        'Pode. A consultoria por hora parte de R$ 170/h e serve para a dúvida pontual: anúncio, preço, canal ou integração. Se a necessidade virar rotina, o acompanhamento mensal costuma fazer mais sentido.',
+    },
+    {
+      pergunta: 'Preciso ter feito o Setup com você para contratar?',
+      resposta:
+        'Não precisa. O acompanhamento e a operação atendem quem já vende, tenha a estrutura vindo de onde for. Se a base estiver muito desorganizada, eu aponto isso na conversa inicial e indico o ajuste antes.',
+    },
+    {
+      pergunta: 'Você garante aumento de vendas no acompanhamento?',
+      resposta:
+        'Não prometo resultado. Meu trabalho é estrutura, rotina e indicador: anúncio revisado, pergunta respondida, preço com a conta certa e prioridade definida com números para você decidir.',
+    },
+  ],
+  relacionados: [
+    {
+      rotulo: 'Serviço',
+      titulo: 'Diagnóstico Express',
+      texto:
+        'Não sabe se o problema é anúncio, preço ou canal? Duas horas de análise com plano em ordem de prioridade.',
+      caminho: 'servicos/diagnostico-express/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender no Mercado Livre',
+      texto:
+        'Reputação, perguntas, envio e ficha técnica: o que pesa na rotina de quem vende no Mercado Livre.',
+      caminho: 'marketplaces/mercado-livre/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender na Amazon',
+      texto:
+        'Ficha completa, oferta em destaque e saúde da conta: a rotina de quem vende na Amazon.',
+      caminho: 'marketplaces/amazon/',
+    },
+  ],
+  servicoSchema: {
+    nome: 'Acompanhamento mensal e consultoria de e-commerce',
+    descricao:
+      'Consultoria por hora e acompanhamento mensal de e-commerce, com leitura de indicadores, otimização de anúncios e prioridade do mês.',
+    precoMinimo: 765,
+    unidade: 'mês',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento, e rotina depois dele. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender a sua operação e te dizer qual formato de apoio faz sentido.',
+};
+---
+<PaginaInterna dados={dados} />

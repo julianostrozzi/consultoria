@@ -1,0 +1,175 @@
+---
+import PaginaInterna from '../../components/PaginaInterna.astro';
+import type { DadosPaginaInterna } from '../../dados/paginas';
+
+const dados: DadosPaginaInterna = {
+  caminho: 'marketplaces/mercado-livre/',
+  secao: 'marketplaces',
+  secaoRotulo: 'Marketplaces',
+  nomeCurto: 'Mercado Livre',
+  tituloSeo: 'Consultoria para vender no Mercado Livre | STROZZI',
+  descricaoSeo:
+    'Consultoria para vender no Mercado Livre: anúncio, reputação, perguntas, envio e preço com a conta certa. Estruture sua operação com a STROZZI.',
+  eyebrow: 'Marketplace · Mercado Livre',
+  h1: 'Consultoria para vender no Mercado Livre com estrutura',
+  lead: 'O Mercado Livre é a vitrine onde o cliente já está procurando. Vender bem ali não é só publicar anúncio: é título que aparece na busca, ficha completa, pergunta respondida rápido, envio no prazo e preço com a conta do canal fechando.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página sobre vender no Mercado Livre e quero agendar a conversa gratuita de 15 minutos.',
+  contextoTitulo: 'Como funciona vender no Mercado Livre',
+  contexto: [
+    'No Mercado Livre, o cliente chega pela busca. Ele digita o que procura, compara anúncios lado a lado e decide em segundos, olhando foto, preço, prazo de entrega e reputação do vendedor. Por isso o anúncio precisa ser encontrado e, depois de encontrado, precisa responder a dúvida antes que ela vire pergunta ou desistência.',
+    'A reputação da conta resume o seu histórico: vendas concluídas, reclamações, cancelamentos e envios no prazo. Conta com reputação boa aparece melhor e passa confiança; conta descuidada perde posição e venda ao mesmo tempo. Reputação não se compra, se constrói com rotina.',
+    'O custo de vender no canal soma a taxa de venda sobre cada pedido e o custo de envio, que varia conforme o produto e a forma de entrega. Confira a tabela vigente do canal antes de precificar, e monte o preço com todos os custos na conta, não só o custo do produto.',
+  ],
+  paraQuemTitulo: 'Para quem faz sentido',
+  paraQuem: [
+    {
+      titulo: 'Quero começar a vender online',
+      texto:
+        'O Mercado Livre costuma ser um bom canal de entrada pela procura que já existe. Com catálogo inicial bem escolhido e anúncio bem feito, você valida a venda online com estrutura.',
+    },
+    {
+      titulo: 'Já vendo e travei',
+      texto:
+        'Os anúncios existem, mas a venda não acompanha. Normalmente o problema está em título, foto, ficha, preço ou tempo de resposta. A análise aponta qual deles pesa mais.',
+    },
+    {
+      titulo: 'Vendo, mas a conta não fecha',
+      texto:
+        'O pedido entra e o resultado não aparece. É hora de refazer a conta do preço com taxa, envio e embalagem, e rever quais produtos valem a pena no canal.',
+    },
+  ],
+  comoFuncionaTitulo: 'Como a STROZZI estrutura sua venda no canal',
+  comoFuncionaLead:
+    'O trabalho segue o método da casa: diagnosticar, estruturar, lançar e otimizar. Nada de publicar anúncio de qualquer jeito e torcer.',
+  passos: [
+    {
+      titulo: 'Diagnosticar',
+      texto:
+        'Olho seus produtos, seus anúncios atuais e a concorrência direta no canal. Definimos catálogo inicial, preço com a conta certa e a ordem de entrada dos produtos.',
+      quando: 'Semana 1',
+    },
+    {
+      titulo: 'Estruturar',
+      texto:
+        'Conta configurada, políticas de envio e troca definidas e estoque centralizado no sistema, com Bling, Tiny ou hub de integração, para não vender o que já acabou.',
+      quando: 'Semana 2',
+    },
+    {
+      titulo: 'Lançar',
+      texto:
+        'Anúncios publicados com título pensado para a busca, foto revisada e ficha técnica completa. Preço, prazo e condições conferidos antes de ir ao ar.',
+      quando: 'Semanas 3 e 4',
+    },
+    {
+      titulo: 'Otimizar',
+      texto:
+        'Rotina de perguntas, reputação e revisão de anúncios com base nos indicadores. O que vende ganha reforço; o que não vende é corrigido ou sai do catálogo do canal.',
+      quando: 'Depois do lançamento',
+    },
+  ],
+  errosTitulo: 'Erros comuns de quem vende no Mercado Livre',
+  erros: [
+    {
+      titulo: 'Título genérico',
+      texto:
+        'Título sem as palavras que o cliente digita na busca. O anúncio pode ser ótimo e mesmo assim ninguém encontra. Título é a porta de entrada do canal.',
+    },
+    {
+      titulo: 'Foto fraca e ficha vazia',
+      texto:
+        'Foto escura, sem escala e sem detalhe, com ficha técnica incompleta. O cliente compara com o anúncio do lado e escolhe o que responde melhor.',
+    },
+    {
+      titulo: 'Pergunta respondida tarde',
+      texto:
+        'Pergunta parada por horas é venda perdida e sinal ruim para a conta. Quem responde rápido e bem converte a dúvida em pedido.',
+    },
+    {
+      titulo: 'Envio atrasado',
+      texto:
+        'Atrasar a postagem derruba a reputação e a posição dos anúncios. Prazo prometido no anúncio precisa caber na sua rotina real de separação e envio.',
+    },
+    {
+      titulo: 'Estoque furado',
+      texto:
+        'Vender produto que acabou em outro canal gera cancelamento, e cancelamento pesa direto na reputação. Estoque centralizado evita esse erro.',
+    },
+    {
+      titulo: 'Preço sem a conta do canal',
+      texto:
+        'Copiar o preço da loja física sem somar taxa de venda e custo de envio. Confira a tabela vigente do canal e precifique com todos os custos.',
+    },
+  ],
+  strozziTitulo: 'O que a STROZZI faz no seu Mercado Livre',
+  strozziTexto:
+    'Sou Juliano Strozzi, consultor de e-commerce com mais de 10 anos de experiência e mais de 800 anúncios gerenciados em marketplaces e lojas próprias. No Mercado Livre, meu trabalho é deixar anúncio, reputação e rotina trabalhando juntos.',
+  strozziItens: [
+    'Análise dos anúncios atuais e do catálogo que vale a pena no canal',
+    'Título, foto e ficha técnica pensados para busca e conversão',
+    'Preço montado com taxa de venda e custo de envio na conta',
+    'Estoque centralizado com Bling, Tiny ou hub de integração',
+    'Rotina de perguntas, reputação e pós-venda organizada',
+    'Leitura de indicadores para decidir o próximo passo com número',
+  ],
+  preco: {
+    rotulo: 'comece pelo diagnóstico, a partir de',
+    valor: 'R$ 340',
+    nota: 'O Diagnóstico Express, a partir de R$ 340, analisa seu cenário e seus anúncios e entrega o plano em ordem de prioridade. Setup e operação de marketplaces são sob consulta, conforme o tamanho da operação.',
+  },
+  faqTitulo: 'Perguntas sobre vender no Mercado Livre',
+  faq: [
+    {
+      pergunta: 'Vale a pena começar a vender online pelo Mercado Livre?',
+      resposta:
+        'Para muita empresa, sim, porque a procura já existe no canal. Mas depende do produto, do preço e da sua capacidade de enviar no prazo. É exatamente essa leitura que o diagnóstico faz antes de você investir.',
+    },
+    {
+      pergunta: 'Quanto custa vender no Mercado Livre?',
+      resposta:
+        'O custo soma a taxa de venda de cada pedido e o custo de envio, além da embalagem e da sua operação. Os valores mudam conforme categoria e forma de entrega, então confira a tabela vigente do canal e monte o preço com todos os custos na conta.',
+    },
+    {
+      pergunta: 'Já vendo no Mercado Livre. Você melhora meus anúncios?',
+      resposta:
+        'Sim. No diagnóstico eu analiso título, foto, ficha, preço e reputação dos anúncios atuais e entrego a prioridade de correção. A execução pode seguir no acompanhamento mensal ou na operação de marketplaces.',
+    },
+    {
+      pergunta: 'Você garante que vou vender mais no canal?',
+      resposta:
+        'Não prometo resultado. Meu trabalho é estrutura, rotina e indicador: anúncio que aparece na busca, pergunta respondida, envio no prazo e preço com a conta certa, para você decidir com números.',
+    },
+  ],
+  relacionados: [
+    {
+      rotulo: 'Serviço',
+      titulo: 'Diagnóstico Express',
+      texto:
+        'Duas horas para analisar seu cenário e seus anúncios no Mercado Livre, com plano em ordem de prioridade.',
+      caminho: 'servicos/diagnostico-express/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender na Shopee',
+      texto:
+        'Outro canal, outra lógica: preço, chat rápido e prazo de postagem na rotina de quem vende na Shopee.',
+      caminho: 'marketplaces/shopee/',
+    },
+    {
+      rotulo: 'Serviço',
+      titulo: 'Acompanhamento e consultoria',
+      texto:
+        'Rotina de perguntas, reputação e otimização de anúncios todo mês, com indicador acompanhado.',
+      caminho: 'servicos/acompanhamento-e-consultoria/',
+    },
+  ],
+  servicoSchema: {
+    nome: 'Consultoria para vender no Mercado Livre',
+    descricao:
+      'Estruturação e otimização da venda no Mercado Livre: anúncios, reputação, perguntas, envio, preço e rotina de pós-venda.',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento, também no Mercado Livre. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento no canal e te dizer qual caminho faz sentido.',
+};
+---
+<PaginaInterna dados={dados} />

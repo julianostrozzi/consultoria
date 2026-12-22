@@ -1,0 +1,175 @@
+---
+import PaginaInterna from '../../components/PaginaInterna.astro';
+import type { DadosPaginaInterna } from '../../dados/paginas';
+
+const dados: DadosPaginaInterna = {
+  caminho: 'marketplaces/amazon/',
+  secao: 'marketplaces',
+  secaoRotulo: 'Marketplaces',
+  nomeCurto: 'Amazon',
+  tituloSeo: 'Consultoria para vender na Amazon | STROZZI',
+  descricaoSeo:
+    'Consultoria para vender na Amazon: cadastro completo, oferta em destaque, logística, avaliações e saúde da conta com estrutura e rotina. Fale com a STROZZI.',
+  eyebrow: 'Marketplace · Amazon',
+  h1: 'Consultoria para vender na Amazon com cadastro e conta saudáveis',
+  lead: 'Na Amazon, a página do produto é compartilhada entre vendedores e a decisão passa pela oferta em destaque. Quem vende bem ali cuida da ficha completa, do preço com todos os custos, da logística e das métricas da conta, sem atalho.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página sobre vender na Amazon e quero agendar a conversa gratuita de 15 minutos.',
+  contextoTitulo: 'Como funciona vender na Amazon',
+  contexto: [
+    'A Amazon organiza o catálogo por produto, não por vendedor. Se o seu produto já existe no catálogo, você entra com a sua oferta na página dele; se não existe, o cadastro que você cria vira a página oficial daquele item. Por isso ficha completa, com atributos, imagens e descrição bem feitos, pesa tanto: ela vende por você e define como o produto aparece na busca.',
+    'Na página do produto, uma oferta ganha destaque e concentra a maior parte das vendas. Preço, prazo de entrega, forma de envio e histórico da conta influenciam quem fica em destaque. Não é só ser o mais barato: é ser a oferta mais confiável e rápida para aquele cliente.',
+    'A conta tem métricas de saúde acompanhadas de perto, como pedidos com problema, cancelamentos e envios no prazo. Descuidar da rotina pode limitar a conta. E o custo de vender soma a taxa de venda de cada pedido e os custos da forma de logística escolhida. Confira a tabela vigente do canal antes de precificar.',
+  ],
+  paraQuemTitulo: 'Para quem faz sentido',
+  paraQuem: [
+    {
+      titulo: 'Produto com procura e ficha forte',
+      texto:
+        'Se o seu produto tem marca, especificação clara e procura, a Amazon pode ser um canal importante, desde que o cadastro seja feito do jeito certo desde o início.',
+    },
+    {
+      titulo: 'Já vendo e não ganho destaque',
+      texto:
+        'Sua oferta existe, mas raramente aparece em destaque na página do produto. Normalmente o problema está em preço, prazo, logística ou histórico da conta.',
+    },
+    {
+      titulo: 'Quero diversificar os canais',
+      texto:
+        'Você já vende em outro marketplace e quer somar a Amazon sem bagunçar estoque e rotina. A entrada planejada define logística e catálogo antes do primeiro pedido.',
+    },
+  ],
+  comoFuncionaTitulo: 'Como a STROZZI estrutura sua venda no canal',
+  comoFuncionaLead:
+    'O trabalho segue o método da casa: diagnosticar, estruturar, lançar e otimizar, respeitando as regras próprias da Amazon.',
+  passos: [
+    {
+      titulo: 'Diagnosticar',
+      texto:
+        'Olho seus produtos, o catálogo que já existe no canal e a concorrência na página de cada item. Definimos onde você entra com oferta e onde vale criar cadastro novo.',
+      quando: 'Semana 1',
+    },
+    {
+      titulo: 'Estruturar',
+      texto:
+        'Conta configurada, forma de logística definida conforme a elegibilidade do canal e estoque centralizado no sistema, com Bling, Tiny ou hub de integração.',
+      quando: 'Semana 2',
+    },
+    {
+      titulo: 'Lançar',
+      texto:
+        'Cadastros completos, com atributos, imagens e descrição revisados, e ofertas com preço montado com taxa e logística na conta.',
+      quando: 'Semanas 3 e 4',
+    },
+    {
+      titulo: 'Otimizar',
+      texto:
+        'Acompanhamento das métricas da conta, das avaliações e da posição das ofertas. Ajuste de preço e prazo com número, para disputar o destaque sem perder a conta.',
+      quando: 'Depois do lançamento',
+    },
+  ],
+  errosTitulo: 'Erros comuns de quem vende na Amazon',
+  erros: [
+    {
+      titulo: 'Ficha incompleta',
+      texto:
+        'Atributos vazios, poucas imagens e descrição pobre. O produto aparece mal na busca e, quando aparece, não responde a dúvida de quem compra.',
+    },
+    {
+      titulo: 'Cadastro duplicado',
+      texto:
+        'Criar uma página nova para produto que já existe no catálogo. Além de confundir o cliente, o cadastro duplicado pode ser removido pelo canal.',
+    },
+    {
+      titulo: 'Preço sem logística na conta',
+      texto:
+        'Precificar sem somar taxa de venda e custo da forma de envio escolhida. Confira a tabela vigente do canal e refaça a conta antes de disputar destaque.',
+    },
+    {
+      titulo: 'Ignorar a saúde da conta',
+      texto:
+        'Cancelamento, atraso e pedido com problema sem acompanhamento. Na Amazon, métrica descuidada limita a conta e pode pausar a venda.',
+    },
+    {
+      titulo: 'Estoque sem sincronia',
+      texto:
+        'Oferta ativa sem produto para enviar. O cancelamento que vem depois pesa na conta e na confiança da sua oferta.',
+    },
+    {
+      titulo: 'Copiar a estratégia de outro canal',
+      texto:
+        'Tratar a Amazon como se fosse outro marketplace qualquer. Catálogo compartilhado e oferta em destaque mudam a lógica do anúncio e do preço.',
+    },
+  ],
+  strozziTitulo: 'O que a STROZZI faz na sua Amazon',
+  strozziTexto:
+    'Sou Juliano Strozzi, consultor de e-commerce com mais de 10 anos de experiência e mais de 800 anúncios gerenciados em marketplaces e lojas próprias. Na Amazon, meu trabalho é cadastro completo, oferta competitiva e conta saudável.',
+  strozziItens: [
+    'Leitura do catálogo existente e escolha de onde entrar com oferta',
+    'Cadastro completo, com atributos, imagens e descrição revisados',
+    'Preço montado com taxa de venda e logística na conta',
+    'Forma de envio definida conforme a elegibilidade do canal',
+    'Estoque centralizado com Bling, Tiny ou hub de integração',
+    'Acompanhamento de métricas da conta, avaliações e ofertas',
+  ],
+  preco: {
+    rotulo: 'comece pelo diagnóstico, a partir de',
+    valor: 'R$ 340',
+    nota: 'O Diagnóstico Express, a partir de R$ 340, analisa seu cenário e seus anúncios e entrega o plano em ordem de prioridade. Setup e operação de marketplaces são sob consulta, conforme o tamanho da operação.',
+  },
+  faqTitulo: 'Perguntas sobre vender na Amazon',
+  faq: [
+    {
+      pergunta: 'A Amazon serve para empresa pequena?',
+      resposta:
+        'Serve, desde que o produto tenha procura, ficha bem feita e preço com a conta fechando. O canal é exigente com cadastro e com as métricas da conta, então a entrada planejada faz diferença.',
+    },
+    {
+      pergunta: 'Quanto custa vender na Amazon?',
+      resposta:
+        'O custo soma a taxa de venda de cada pedido e os custos da forma de logística que você usar, que variam conforme o produto e o serviço escolhido. Confira a tabela vigente do canal antes de precificar e de disputar a oferta em destaque.',
+    },
+    {
+      pergunta: 'Preciso usar a logística da Amazon?',
+      resposta:
+        'Não necessariamente. O canal oferece formas diferentes de envio, com elegibilidade e custos próprios, além do envio feito por você. A escolha entra no diagnóstico, olhando prazo, custo e a sua rotina.',
+    },
+    {
+      pergunta: 'Você garante que minha oferta vai ganhar destaque?',
+      resposta:
+        'Não prometo resultado. Meu trabalho é estrutura, rotina e indicador: cadastro completo, preço com a conta certa, envio no prazo e conta saudável, para a sua oferta competir bem na página do produto.',
+    },
+  ],
+  relacionados: [
+    {
+      rotulo: 'Serviço',
+      titulo: 'Diagnóstico Express',
+      texto:
+        'Duas horas para analisar seus produtos e o catálogo da Amazon, com plano em ordem de prioridade.',
+      caminho: 'servicos/diagnostico-express/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender no Mercado Livre',
+      texto:
+        'Outra lógica de canal: busca, reputação e perguntas na rotina de quem vende no Mercado Livre.',
+      caminho: 'marketplaces/mercado-livre/',
+    },
+    {
+      rotulo: 'Serviço',
+      titulo: 'Acompanhamento e consultoria',
+      texto:
+        'Métricas da conta, avaliações e ofertas acompanhadas todo mês, com prioridade definida por número.',
+      caminho: 'servicos/acompanhamento-e-consultoria/',
+    },
+  ],
+  servicoSchema: {
+    nome: 'Consultoria para vender na Amazon',
+    descricao:
+      'Estruturação e otimização da venda na Amazon: cadastro completo, oferta em destaque, logística, avaliações e saúde da conta.',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento, também na Amazon. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento no canal e te dizer qual caminho faz sentido.',
+};
+---
+<PaginaInterna dados={dados} />

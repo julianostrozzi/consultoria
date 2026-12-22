@@ -1,0 +1,175 @@
+---
+import PaginaInterna from '../../components/PaginaInterna.astro';
+import type { DadosPaginaInterna } from '../../dados/paginas';
+
+const dados: DadosPaginaInterna = {
+  caminho: 'marketplaces/americanas/',
+  secao: 'marketplaces',
+  secaoRotulo: 'Marketplaces',
+  nomeCurto: 'Americanas',
+  tituloSeo: 'Consultoria para vender na Americanas | STROZZI',
+  descricaoSeo:
+    'Consultoria para vender na Americanas Marketplace: cadastro, preço, prazo, reputação e integração com a sua operação. Estruture o canal com a STROZZI.',
+  eyebrow: 'Marketplace · Americanas',
+  h1: 'Consultoria para vender na Americanas com estrutura',
+  lead: 'A Americanas Marketplace é outra vitrine conhecida do varejo brasileiro para somar à sua operação. Como em todo canal, o resultado vem de cadastro completo, preço com a conta certa, prazo cumprido e reputação cuidada.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página sobre vender na Americanas e quero agendar a conversa gratuita de 15 minutos.',
+  contextoTitulo: 'Como funciona vender na Americanas',
+  contexto: [
+    'Na Americanas Marketplace, o seu produto aparece na busca do site e do aplicativo da Americanas, ao lado de ofertas de outros vendedores. O cliente compara preço, prazo de entrega, avaliação e clareza do anúncio antes de decidir. Cadastro fraco some na comparação, mesmo com produto bom.',
+    'A reputação da conta resume o seu histórico no canal: pedidos entregues no prazo, cancelamentos e reclamações resolvidas. Conta bem cuidada aparece melhor e passa confiança; conta descuidada perde posição e pode ter a venda limitada.',
+    'O custo de vender soma a taxa de venda de cada pedido e os custos da forma de entrega escolhida entre as opções do canal. As condições dos marketplaces mudam com o tempo, então confira a tabela vigente do canal antes de precificar e de publicar suas ofertas.',
+  ],
+  paraQuemTitulo: 'Para quem faz sentido',
+  paraQuem: [
+    {
+      titulo: 'Quero mais um canal de venda',
+      texto:
+        'Você já vende em outro marketplace ou na loja própria e quer reduzir a dependência de uma única vitrine, somando a Americanas com estoque e pedidos centralizados.',
+    },
+    {
+      titulo: 'Produto de varejo com procura',
+      texto:
+        'Categorias típicas de varejo encontram procura no canal. O diagnóstico mostra quais produtos seus têm preço, envio e cadastro para competir ali.',
+    },
+    {
+      titulo: 'Conta aberta e esquecida',
+      texto:
+        'Você abriu a conta, publicou alguns produtos e o canal parou. Normalmente falta cadastro completo, preço revisto e rotina de pós-venda para a venda girar.',
+    },
+  ],
+  comoFuncionaTitulo: 'Como a STROZZI estrutura sua venda no canal',
+  comoFuncionaLead:
+    'O trabalho segue o método da casa: diagnosticar, estruturar, lançar e otimizar, adaptado às regras da Americanas Marketplace.',
+  passos: [
+    {
+      titulo: 'Diagnosticar',
+      texto:
+        'Olho seus produtos, seus preços e a concorrência direta no canal. Definimos o catálogo de entrada e a conta de preço com taxa e entrega incluídas.',
+      quando: 'Semana 1',
+    },
+    {
+      titulo: 'Estruturar',
+      texto:
+        'Conta configurada, forma de entrega definida entre as opções do canal e estoque centralizado no sistema, com Bling, Tiny ou hub de integração.',
+      quando: 'Semana 2',
+    },
+    {
+      titulo: 'Lançar',
+      texto:
+        'Cadastros completos, com título claro, imagens revisadas e ficha preenchida. Prazo prometido alinhado com a sua rotina real de separação e envio.',
+      quando: 'Semanas 3 e 4',
+    },
+    {
+      titulo: 'Otimizar',
+      texto:
+        'Acompanhamento de reputação, avaliações e indicadores do canal. Ajuste de cadastro e preço com número, acompanhando as mudanças de regra da plataforma.',
+      quando: 'Depois do lançamento',
+    },
+  ],
+  errosTitulo: 'Erros comuns de quem vende na Americanas',
+  erros: [
+    {
+      titulo: 'Publicar e esquecer',
+      texto:
+        'Abrir a conta, subir produtos e nunca mais olhar. Sem revisão de cadastro, preço e reputação, o canal não gira e a conta esfria.',
+    },
+    {
+      titulo: 'Cadastro incompleto',
+      texto:
+        'Ficha vazia, poucas imagens e título genérico. Na comparação com outras ofertas, o cliente escolhe o anúncio que responde melhor.',
+    },
+    {
+      titulo: 'Preço sem a conta do canal',
+      texto:
+        'Copiar o preço de outro canal sem somar taxa de venda e custo de entrega daqui. Confira a tabela vigente do canal antes de publicar.',
+    },
+    {
+      titulo: 'Prazo que a rotina não cumpre',
+      texto:
+        'Prometer entrega rápida sem estrutura para separar e postar. Atraso vira reclamação e pesa na reputação da conta.',
+    },
+    {
+      titulo: 'Estoque separado do resto',
+      texto:
+        'A Americanas com estoque próprio, atualizado na mão, enquanto outros canais vendem o mesmo item. O cancelamento aparece e cobra seu preço.',
+    },
+    {
+      titulo: 'Ignorar mudança de regra',
+      texto:
+        'Marketplace muda taxa, prazo e política com frequência. Quem não acompanha as regras vigentes precifica errado e descobre no fechamento do mês.',
+    },
+  ],
+  strozziTitulo: 'O que a STROZZI faz na sua Americanas',
+  strozziTexto:
+    'Sou Juliano Strozzi, consultor de e-commerce com mais de 10 anos de experiência e mais de 800 anúncios gerenciados em marketplaces e lojas próprias. Na Americanas, meu trabalho é tirar o canal do esquecimento e deixar cadastro, preço e rotina no padrão.',
+  strozziItens: [
+    'Escolha dos produtos que têm preço e envio para o canal',
+    'Cadastro completo, com título, imagens e ficha revisados',
+    'Preço montado com taxa de venda e custo de entrega na conta',
+    'Forma de entrega definida entre as opções do canal',
+    'Estoque e pedidos centralizados com Bling, Tiny ou hub',
+    'Acompanhamento de reputação, avaliações e regras vigentes',
+  ],
+  preco: {
+    rotulo: 'comece pelo diagnóstico, a partir de',
+    valor: 'R$ 340',
+    nota: 'O Diagnóstico Express, a partir de R$ 340, analisa seu cenário e seus anúncios e entrega o plano em ordem de prioridade. Setup e operação de marketplaces são sob consulta, conforme o tamanho da operação.',
+  },
+  faqTitulo: 'Perguntas sobre vender na Americanas',
+  faq: [
+    {
+      pergunta: 'Vale a pena somar a Americanas aos outros canais?',
+      resposta:
+        'Para muita operação, sim: cada canal a mais reduz a dependência de uma única vitrine. O cuidado é entrar com catálogo escolhido, preço com a conta certa e estoque centralizado, para o canal novo não virar retrabalho.',
+    },
+    {
+      pergunta: 'Quanto custa vender na Americanas Marketplace?',
+      resposta:
+        'O custo soma a taxa de venda de cada pedido e os custos da forma de entrega escolhida. Como as condições mudam, confira a tabela vigente do canal antes de precificar e de publicar suas ofertas.',
+    },
+    {
+      pergunta: 'Minha conta já existe e está parada. Dá para recuperar?',
+      resposta:
+        'Na maioria dos casos, sim. O diagnóstico olha cadastro, preço, reputação e rotina da conta e entrega a prioridade de correção. A execução pode seguir no acompanhamento ou na operação de marketplaces.',
+    },
+    {
+      pergunta: 'Você garante vendas na Americanas?',
+      resposta:
+        'Não prometo resultado. Meu trabalho é estrutura, rotina e indicador: cadastro completo, preço com a conta certa, prazo cumprido e reputação cuidada, para você decidir com números.',
+    },
+  ],
+  relacionados: [
+    {
+      rotulo: 'Serviço',
+      titulo: 'Diagnóstico Express',
+      texto:
+        'Duas horas para analisar sua conta e seus produtos na Americanas, com plano em ordem de prioridade.',
+      caminho: 'servicos/diagnostico-express/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender no Magalu',
+      texto:
+        'Outra vitrine forte do varejo: cadastro, prazo e reputação na rotina de quem vende no Magalu.',
+      caminho: 'marketplaces/magalu/',
+    },
+    {
+      rotulo: 'Serviço',
+      titulo: 'Acompanhamento e consultoria',
+      texto:
+        'Rotina, reputação e indicador acompanhados todo mês, em todos os seus canais.',
+      caminho: 'servicos/acompanhamento-e-consultoria/',
+    },
+  ],
+  servicoSchema: {
+    nome: 'Consultoria para vender na Americanas',
+    descricao:
+      'Estruturação e otimização da venda na Americanas Marketplace: cadastro, preço, prazo, reputação e integração com a operação.',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento, também na Americanas. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento no canal e te dizer qual caminho faz sentido.',
+};
+---
+<PaginaInterna dados={dados} />

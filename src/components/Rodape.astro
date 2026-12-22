@@ -1,9 +1,39 @@
+---
+import { AGENDA_URL, BASE } from '../dados/paginas';
+
+/* Sem props, sai o rodapé aprovado da home, com as fileiras novas de links
+   de Serviços e Marketplaces. Nas páginas internas, raiz e prefixo apontam
+   para a base e o WhatsApp leva a mensagem da página. */
+interface Props {
+  prefixo?: string;
+  raiz?: string;
+  whatsHref?: string;
+}
+const {
+  prefixo = '',
+  raiz = '',
+  whatsHref = 'https://wa.me/5527992693208?text=Oi%20Juliano%2C%20vi%20sua%20p%C3%A1gina%20de%20consultoria%20em%20e-commerce%20e%20quero%20agendar%20a%20conversa%20gratuita%20de%2015%20minutos.',
+} = Astro.props;
+const servicos = [
+  ['servicos/diagnostico-express/', 'Diagnóstico Express'],
+  ['servicos/setup-de-ecommerce/', 'Setup de e-commerce'],
+  ['servicos/acompanhamento-e-consultoria/', 'Acompanhamento e consultoria'],
+];
+const marketplaces = [
+  ['marketplaces/mercado-livre/', 'Mercado Livre'],
+  ['marketplaces/shopee/', 'Shopee'],
+  ['marketplaces/amazon/', 'Amazon'],
+  ['marketplaces/magalu/', 'Magalu'],
+  ['marketplaces/americanas/', 'Americanas'],
+  ['marketplaces/loja-propria/', 'Loja própria'],
+];
+---
 <!-- 12 · Rodapé-documento -->
 <footer id="contato">
   <div class="in">
     <div class="foot">
       <div>
-        <img class="logo" src="img/logo-branco.svg" alt="STROZZI" width="196" height="34">
+        <img class="logo" src={`${prefixo}img/logo-branco.svg`} alt="STROZZI" width="196" height="34">
         <p class="apoio">Estratégia, operação e crescimento para o seu e-commerce.</p>
         <p class="mae">Estrutura antes de crescimento.</p>
       </div>
@@ -15,7 +45,7 @@
       <div>
         <h3>Contato</h3>
         <ul>
-          <li><a href="https://wa.me/5527992693208?text=Oi%20Juliano%2C%20vi%20sua%20p%C3%A1gina%20de%20consultoria%20em%20e-commerce%20e%20quero%20agendar%20a%20conversa%20gratuita%20de%2015%20minutos." target="_blank" rel="noopener">WhatsApp: 27 99269-3208<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href={whatsHref} target="_blank" rel="noopener">WhatsApp: 27 99269-3208<span class="sr"> (abre em nova aba)</span></a></li>
           <li><a href="mailto:strozzi.ecommerce@gmail.com">strozzi.ecommerce@gmail.com</a></li>
         </ul>
         <div class="social">
@@ -26,14 +56,22 @@
     </div>
     <nav aria-label="Rodapé" style="margin-top:40px">
       <ul style="flex-direction:row;flex-wrap:wrap;gap:4px 26px">
-        <li><a href="#momento">Momento</a></li><li><a href="#metodo">Método</a></li><li><a href="#pacotes">Pacotes</a></li><li><a href="#sobre">Quem sou</a></li><li><a href="#perguntas">Perguntas</a></li><li><a href="#agendar">Agendar</a></li>
+        <li><a href={`${raiz}#momento`}>Momento</a></li><li><a href={`${raiz}#metodo`}>Método</a></li><li><a href={`${raiz}#pacotes`}>Pacotes</a></li><li><a href={`${raiz}#sobre`}>Quem sou</a></li><li><a href={`${raiz}#perguntas`}>Perguntas</a></li><li><a href={`${raiz}#agendar`}>Agendar</a></li>
       </ul>
+    </nav>
+    <nav class="foot-links" aria-label="Serviços">
+      <p>Serviços</p>
+      <ul>{servicos.map(([caminho, rotulo]) => <li><a href={`${BASE}${caminho}`}>{rotulo}</a></li>)}</ul>
+    </nav>
+    <nav class="foot-links" aria-label="Marketplaces">
+      <p>Marketplaces</p>
+      <ul>{marketplaces.map(([caminho, rotulo]) => <li><a href={`${BASE}${caminho}`}>{rotulo}</a></li>)}</ul>
     </nav>
     <p class="legal">Este site usa o Google Analytics e o Microsoft Clarity para medir visitas de forma agregada, e o Pixel do Meta para mostrar a STROZZI a quem já visitou o site no Facebook e no Instagram.</p>
   </div>
 </footer>
 
 <div class="mbar" id="mbar" aria-label="Atalho para agendar">
-  <a class="btn" href="https://calendar.app.google/VEY8WR7DD1QH2AjC9" target="_blank" rel="noopener">Agendar conversa gratuita de 15 min<span class="sr"> (abre em nova aba)</span></a>
-  <a class="wa" href="https://wa.me/5527992693208?text=Oi%20Juliano%2C%20vi%20sua%20p%C3%A1gina%20de%20consultoria%20em%20e-commerce%20e%20quero%20agendar%20a%20conversa%20gratuita%20de%2015%20minutos." target="_blank" rel="noopener">WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+  <a class="btn" href={AGENDA_URL} target="_blank" rel="noopener">Agendar conversa gratuita de 15 min<span class="sr"> (abre em nova aba)</span></a>
+  <a class="wa" href={whatsHref} target="_blank" rel="noopener">WhatsApp<span class="sr"> (abre em nova aba)</span></a>
 </div>

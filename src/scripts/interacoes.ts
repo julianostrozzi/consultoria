@@ -28,8 +28,9 @@ const mbar = document.getElementById('mbar');
 const hero = document.getElementById('inicio');
 const esconde = ['agendar', 'fechamento', 'contato'].map((id) => document.getElementById(id));
 function barra(): void {
-  if (!mbar || !hero) return;
-  const passouHero = hero.getBoundingClientRect().bottom < 0;
+  if (!mbar) return;
+  // Nas páginas internas não há hero da home: a barra aparece depois da dobra.
+  const passouHero = hero ? hero.getBoundingClientRect().bottom < 0 : window.scrollY > 420;
   let emZona = esconde.some((el) => {
     if (!el) return false;
     const r = el.getBoundingClientRect();
