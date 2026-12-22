@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Copiar binários já versionados para public/
+        # Fontes, imagens, og.jpg e apple-touch-icon já vivem no repositório
+        # (raiz, fontes/ e img/); o build reaproveita esses arquivos em vez de
+        # duplicar binários em public/.
+        run: |
+          mkdir -p public/fontes public/img
+          cp fontes/*.woff2 public/fontes/
+          cp img/juliano-recorte.webp img/juliano-recorte-360.webp img/juliano-recorte-480.webp img/painel-indicadores.webp img/painel-indicadores-560.webp public/img/
+          cp og.jpg apple-touch-icon.png public/
+      - name: Instalar dependências
+        run: npm ci
+      - name: Conferir tipos (astro check)
+        run: npm run check
+      - name: Build
+        run: npm run build
+      - name: Links internos e peso do dist
+        run: npm run check:dist

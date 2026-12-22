@@ -1,0 +1,59 @@
+name: Deploy no GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Copiar binários já versionados para public/
+        # Fontes, imagens, og.jpg e apple-touch-icon já vivem no repositório
+        # (raiz, fontes/ e img/); o build reaproveita esses arquivos em vez de
+        # duplicar binários em public/.
+        run: |
+          mkdir -p public/fontes public/img
+          cp fontes/*.woff2 public/fontes/
+          cp img/juliano-recorte.webp img/juliano-recorte-360.webp img/juliano-recorte-480.webp img/painel-indicadores.webp img/painel-indicadores-560.webp public/img/
+          cp og.jpg apple-touch-icon.png public/
+      - name: Instalar dependências
+        run: npm ci
+      - name: Conferir tipos
+        run: npm run check
+      - name: Build
+        run: npm run build
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+      - name: Enviar artefato do Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar no Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
