@@ -1,0 +1,175 @@
+---
+import PaginaInterna from '../../components/PaginaInterna.astro';
+import type { DadosPaginaInterna } from '../../dados/paginas';
+
+const dados: DadosPaginaInterna = {
+  caminho: 'marketplaces/shopee/',
+  secao: 'marketplaces',
+  secaoRotulo: 'Marketplaces',
+  nomeCurto: 'Shopee',
+  tituloSeo: 'Consultoria para vender na Shopee | STROZZI',
+  descricaoSeo:
+    'Consultoria para vender na Shopee: anúncio, preço, chat, avaliações e prazo de postagem com estrutura e rotina. Conheça o trabalho da STROZZI no canal.',
+  eyebrow: 'Marketplace · Shopee',
+  h1: 'Consultoria para vender na Shopee sem entrar na guerra de preço',
+  lead: 'A Shopee atrai pelo preço, mas quem vende bem ali não é só quem cobra menos. É quem tem anúncio claro, variação bem cadastrada, chat respondido rápido, postagem no prazo e preço com a conta do canal fechando.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página sobre vender na Shopee e quero agendar a conversa gratuita de 15 minutos.',
+  contextoTitulo: 'Como funciona vender na Shopee',
+  contexto: [
+    'Na Shopee, o cliente compara muito e decide rápido, geralmente pelo celular. Foto, preço final com frete, avaliação da loja e prazo de postagem pesam na decisão. Anúncio confuso, com variação mal cadastrada ou foto que não mostra o tamanho real do produto, perde a venda e ainda gera devolução.',
+    'O chat é parte da venda. Dúvida respondida rápido vira pedido; dúvida parada vira compra na loja do lado. O mesmo vale para a postagem: o prazo que você promete no anúncio precisa ser o prazo que a sua rotina cumpre, porque atraso aparece na avaliação da loja.',
+    'O custo de vender no canal soma a taxa de venda de cada pedido e os custos ligados ao envio e às ações promocionais que você escolher participar. Confira a tabela vigente do canal antes de precificar, principalmente antes de entrar em qualquer campanha de desconto.',
+  ],
+  paraQuemTitulo: 'Para quem faz sentido',
+  paraQuem: [
+    {
+      titulo: 'Produto de giro e ticket acessível',
+      texto:
+        'Se o seu produto tem procura, preço competitivo e envio simples, a Shopee pode ser um canal forte de volume, desde que a conta feche com todos os custos.',
+    },
+    {
+      titulo: 'Já vendo e só desconto resolve',
+      texto:
+        'Você só vende quando baixa o preço e a conta não fecha. Normalmente o problema está no anúncio, na variação, na foto ou na avaliação da loja, não só no preço.',
+    },
+    {
+      titulo: 'Quero um segundo canal',
+      texto:
+        'Você já vende em outro marketplace ou na loja própria e quer testar a Shopee sem bagunçar estoque e rotina. A entrada planejada evita retrabalho.',
+    },
+  ],
+  comoFuncionaTitulo: 'Como a STROZZI estrutura sua venda no canal',
+  comoFuncionaLead:
+    'O trabalho segue o método da casa: diagnosticar, estruturar, lançar e otimizar, adaptado à lógica da Shopee.',
+  passos: [
+    {
+      titulo: 'Diagnosticar',
+      texto:
+        'Olho seus produtos e a concorrência direta no canal. Definimos quais itens têm preço e envio para competir na Shopee e quais ficam fora, sem forçar catálogo.',
+      quando: 'Semana 1',
+    },
+    {
+      titulo: 'Estruturar',
+      texto:
+        'Loja organizada por categorias, políticas de envio e troca claras e estoque centralizado no sistema, com Bling, Tiny ou hub de integração.',
+      quando: 'Semana 2',
+    },
+    {
+      titulo: 'Lançar',
+      texto:
+        'Anúncios com título pensado para a busca, foto que mostra o produto de verdade e variações cadastradas sem confusão de cor, tamanho ou modelo.',
+      quando: 'Semanas 3 e 4',
+    },
+    {
+      titulo: 'Otimizar',
+      texto:
+        'Rotina de chat, avaliações e prazo de postagem acompanhada por indicador. Desconto só entra com a conta feita, nunca como única estratégia.',
+      quando: 'Depois do lançamento',
+    },
+  ],
+  errosTitulo: 'Erros comuns de quem vende na Shopee',
+  erros: [
+    {
+      titulo: 'Competir só no preço',
+      texto:
+        'Baixar o preço sem refazer a conta com taxa, envio e embalagem. A venda cresce e o resultado some. Preço baixo sem conta é prejuízo com volume.',
+    },
+    {
+      titulo: 'Variação confusa',
+      texto:
+        'Cor, tamanho e modelo misturados no mesmo anúncio, sem foto de cada variação. O cliente compra errado, devolve e avalia mal a loja.',
+    },
+    {
+      titulo: 'Foto sem escala',
+      texto:
+        'Foto que não mostra o tamanho real nem o que vem na caixa. Na Shopee, expectativa errada vira devolução e avaliação negativa.',
+    },
+    {
+      titulo: 'Chat demorado',
+      texto:
+        'Dúvida respondida no dia seguinte. No celular, o cliente não espera: ele volta para a busca e compra de outra loja.',
+    },
+    {
+      titulo: 'Postagem atrasada',
+      texto:
+        'Prometer prazo curto no anúncio e postar depois. O atraso aparece para o cliente e pesa na avaliação e na posição da loja.',
+    },
+    {
+      titulo: 'Entrar em campanha sem conta',
+      texto:
+        'Participar de ação promocional do canal sem somar todos os custos do pedido. Confira as regras e a tabela vigente antes de aceitar o desconto.',
+    },
+  ],
+  strozziTitulo: 'O que a STROZZI faz na sua Shopee',
+  strozziTexto:
+    'Sou Juliano Strozzi, consultor de e-commerce com mais de 10 anos de experiência e mais de 800 anúncios gerenciados em marketplaces e lojas próprias. Na Shopee, meu trabalho é trocar a guerra de preço por anúncio, rotina e conta bem feita.',
+  strozziItens: [
+    'Escolha dos produtos que têm preço e envio para o canal',
+    'Anúncio com título, foto e variações claras para o celular',
+    'Preço montado com taxa de venda e custos de envio na conta',
+    'Loja organizada por categorias, com políticas claras',
+    'Estoque centralizado com Bling, Tiny ou hub de integração',
+    'Rotina de chat, avaliações e postagem acompanhada por indicador',
+  ],
+  preco: {
+    rotulo: 'comece pelo diagnóstico, a partir de',
+    valor: 'R$ 340',
+    nota: 'O Diagnóstico Express, a partir de R$ 340, analisa seu cenário e seus anúncios e entrega o plano em ordem de prioridade. Setup e operação de marketplaces são sob consulta, conforme o tamanho da operação.',
+  },
+  faqTitulo: 'Perguntas sobre vender na Shopee',
+  faq: [
+    {
+      pergunta: 'Preciso ter o menor preço para vender na Shopee?',
+      resposta:
+        'Não precisa, mas preço importa no canal. Anúncio claro, avaliação boa, chat rápido e postagem no prazo também decidem a compra. O erro é baixar o preço sem a conta completa do pedido.',
+    },
+    {
+      pergunta: 'Quanto custa vender na Shopee?',
+      resposta:
+        'O custo soma a taxa de venda de cada pedido e os custos ligados ao envio e às ações promocionais que você participar. Como as regras mudam, confira a tabela vigente do canal e precifique com todos os custos antes de anunciar.',
+    },
+    {
+      pergunta: 'Posso vender na Shopee e no Mercado Livre ao mesmo tempo?',
+      resposta:
+        'Pode, e para muita operação faz sentido. O cuidado é centralizar estoque e pedidos em um sistema, com Bling, Tiny ou hub de integração, para não vender o mesmo produto duas vezes.',
+    },
+    {
+      pergunta: 'Você garante que vou vender mais na Shopee?',
+      resposta:
+        'Não prometo resultado. Meu trabalho é estrutura, rotina e indicador: produto certo no canal, anúncio claro, chat respondido e preço com a conta certa, para você decidir com números.',
+    },
+  ],
+  relacionados: [
+    {
+      rotulo: 'Serviço',
+      titulo: 'Diagnóstico Express',
+      texto:
+        'Duas horas para analisar se os seus produtos têm preço e envio para a Shopee, com plano em ordem de prioridade.',
+      caminho: 'servicos/diagnostico-express/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender no Mercado Livre',
+      texto:
+        'Reputação, perguntas e envio no prazo: como funciona a rotina de quem vende no Mercado Livre.',
+      caminho: 'marketplaces/mercado-livre/',
+    },
+    {
+      rotulo: 'Serviço',
+      titulo: 'Setup de e-commerce',
+      texto:
+        'Loja e marketplaces estruturados e integrados, com estoque e pedidos centralizados no sistema.',
+      caminho: 'servicos/setup-de-ecommerce/',
+    },
+  ],
+  servicoSchema: {
+    nome: 'Consultoria para vender na Shopee',
+    descricao:
+      'Estruturação e otimização da venda na Shopee: anúncios, variações, preço, chat, avaliações e prazo de postagem.',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento, também na Shopee. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento no canal e te dizer qual caminho faz sentido.',
+};
+---
+<PaginaInterna dados={dados} />

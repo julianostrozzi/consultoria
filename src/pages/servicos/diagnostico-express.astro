@@ -1,0 +1,175 @@
+---
+import PaginaInterna from '../../components/PaginaInterna.astro';
+import type { DadosPaginaInterna } from '../../dados/paginas';
+
+const dados: DadosPaginaInterna = {
+  caminho: 'servicos/diagnostico-express/',
+  secao: 'servicos',
+  secaoRotulo: 'Serviços',
+  nomeCurto: 'Diagnóstico Express',
+  tituloSeo: 'Diagnóstico de e-commerce para PMEs | STROZZI',
+  descricaoSeo:
+    'Diagnóstico de e-commerce em duas horas: análise do seu cenário e dos seus anúncios, com plano de próximos passos em ordem de prioridade. A partir de R$ 340.',
+  eyebrow: 'Serviço · Por onde começar',
+  h1: 'Diagnóstico de e-commerce: onde você está e qual é o próximo passo',
+  lead: 'Duas horas para analisar o seu cenário e os seus anúncios e sair com um plano de próximos passos em ordem de prioridade. É a porta de entrada para qualquer projeto maior, e também serve para quem só quer decidir com números antes de investir.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página do Diagnóstico Express e quero agendar a conversa gratuita de 15 minutos.',
+  contextoTitulo: 'O que é o Diagnóstico Express',
+  contexto: [
+    'O Diagnóstico Express é uma análise do momento do seu negócio online, feita com você, em duas horas. Eu olho os seus produtos, os canais em que você já vende ou quer vender, os anúncios que já existem, o cadastro, o preço praticado e a rotina de pedidos e envios. No fim, você recebe um plano de próximos passos em ordem de prioridade: o que fazer primeiro, em qual canal e por quê.',
+    'Ele existe porque a ordem das decisões custa caro no e-commerce. Abrir canal antes de organizar catálogo e estoque, por exemplo, gera retrabalho e cancelamento. O diagnóstico coloca a ordem certa antes de qualquer investimento maior, e deixa claro também o que não vale a pena fazer agora.',
+    'O diagnóstico não executa o plano. Ele entrega a leitura do cenário e a prioridade. A execução vem depois, no Setup, no acompanhamento ou com a sua própria equipe, do jeito que fizer sentido para você.',
+  ],
+  paraQuemTitulo: 'Para quem faz sentido',
+  paraQuem: [
+    {
+      titulo: 'Ainda não vendo online',
+      texto:
+        'Você tem comércio ou produtos e quer começar a vender pela internet, mas não sabe qual canal abrir primeiro nem quanto de estrutura precisa antes da primeira venda.',
+    },
+    {
+      titulo: 'Já vendo e estou travado',
+      texto:
+        'A loja ou os anúncios já existem, mas a venda não acompanha o esforço. O diagnóstico aponta onde está o gargalo: anúncio, preço, canal, cadastro ou rotina.',
+    },
+    {
+      titulo: 'Quero um segundo olhar',
+      texto:
+        'Você já tem uma operação rodando e quer uma leitura externa, com prioridade e número, antes de decidir o próximo investimento ou o próximo canal.',
+    },
+  ],
+  comoFuncionaTitulo: 'Como funciona na prática',
+  comoFuncionaLead:
+    'O caminho é curto e começa sem custo. Você só paga pelo diagnóstico depois de entender, na conversa inicial, se ele faz sentido para o seu caso.',
+  passos: [
+    {
+      titulo: 'Conversa de 15 minutos',
+      texto:
+        'Sem custo, pelo WhatsApp ou por chamada de vídeo. Você conta o momento do negócio e eu digo se o diagnóstico é o passo certo ou se outro caminho faz mais sentido.',
+      quando: 'Sem custo',
+    },
+    {
+      titulo: 'Levantamento do cenário',
+      texto:
+        'Antes da sessão, você me passa o que já existe: canais, anúncios, catálogo e sistema que usa. Eu chego à conversa com o material já olhado, sem gastar o seu tempo com o óbvio.',
+      quando: 'Antes da sessão',
+    },
+    {
+      titulo: 'Sessão de duas horas',
+      texto:
+        'Analisamos juntos cenário, anúncios, preço e rotina. Eu mostro o que está funcionando, o que está travando e o que é ruído, com a conta por trás de cada ponto.',
+      quando: 'Duas horas',
+    },
+    {
+      titulo: 'Plano em ordem de prioridade',
+      texto:
+        'Você sai com os próximos passos ordenados: o que fazer primeiro, em qual canal e por quê. Com esse plano, a decisão de investir em um Setup ou seguir sozinho fica objetiva.',
+      quando: 'Entrega',
+    },
+  ],
+  errosTitulo: 'Erros que o diagnóstico costuma revelar',
+  erros: [
+    {
+      titulo: 'Investir na ordem errada',
+      texto:
+        'Abrir um canal novo antes de organizar catálogo, estoque e preço. O canal novo só repete o problema do canal atual, com mais trabalho.',
+    },
+    {
+      titulo: 'Preço sem a conta do canal',
+      texto:
+        'Precificar olhando só o custo do produto, sem somar a taxa de venda, o custo de envio e as despesas da operação. A venda acontece e a conta não fecha.',
+    },
+    {
+      titulo: 'Anúncio que ninguém encontra',
+      texto:
+        'Título genérico, foto fraca e ficha incompleta. O produto é bom, mas o anúncio não aparece na busca do canal nem convence quem chega.',
+    },
+    {
+      titulo: 'Estoque espalhado',
+      texto:
+        'Cada canal com um estoque próprio, atualizado na mão. Resultado: venda de produto que já acabou, cancelamento e reputação prejudicada.',
+    },
+    {
+      titulo: 'Decidir no feeling',
+      texto:
+        'Sem indicador acompanhado, toda decisão vira opinião. O diagnóstico define quais números olhar e com que frequência.',
+    },
+    {
+      titulo: 'Depender de um canal só',
+      texto:
+        'Toda a venda em uma única vitrine. Se a regra do canal muda, a operação inteira sente. O plano mostra qual é o próximo canal e quando abrir.',
+    },
+  ],
+  strozziTitulo: 'O que você recebe',
+  strozziTexto:
+    'Sou Juliano Strozzi, consultor de e-commerce com mais de 10 anos de experiência e mais de 800 anúncios gerenciados em marketplaces e lojas próprias. No diagnóstico, esse repertório vira uma leitura direta do seu caso, sem relatório genérico.',
+  strozziItens: [
+    'Análise do seu momento e dos seus anúncios, se já tiver',
+    'Leitura de preço com os custos de cada canal na conta',
+    'Plano de próximos passos em ordem de prioridade, com canal e motivo',
+    'Indicação do que não fazer agora, para não gastar na ordem errada',
+    'Ordem de grandeza do investimento seguinte, quando houver',
+  ],
+  preco: {
+    rotulo: 'a partir de',
+    valor: 'R$ 340',
+    nota: 'O valor parte de R$ 340 e muda conforme o tamanho da operação. Na conversa gratuita de 15 minutos eu já te digo o valor do seu caso, antes de qualquer compromisso.',
+  },
+  faqTitulo: 'Perguntas sobre o Diagnóstico Express',
+  faq: [
+    {
+      pergunta: 'O diagnóstico é a mesma coisa que a conversa gratuita?',
+      resposta:
+        'Não. A conversa de 15 minutos é gratuita e serve para entender o seu momento e indicar o caminho. O Diagnóstico Express é um serviço pago, a partir de R$ 340, com duas horas de análise e um plano de próximos passos em ordem de prioridade.',
+    },
+    {
+      pergunta: 'Preciso já vender online para fazer o diagnóstico?',
+      resposta:
+        'Não precisa. Para quem ainda não vende, o diagnóstico define o canal de entrada, o catálogo inicial e a estrutura mínima antes da primeira venda. Para quem já vende, ele analisa os anúncios e a rotina que já existem.',
+    },
+    {
+      pergunta: 'O diagnóstico inclui a execução do plano?',
+      resposta:
+        'Não inclui. O diagnóstico entrega a análise e a prioridade. A execução pode vir depois, em um Setup de e-commerce ou no acompanhamento, ou ficar com a sua equipe usando o plano como roteiro.',
+    },
+    {
+      pergunta: 'Você garante que vou vender mais depois do diagnóstico?',
+      resposta:
+        'Não prometo resultado. O diagnóstico entrega estrutura de decisão: onde você está, o que trava e qual é a ordem certa dos próximos passos, para você investir com números e não no feeling.',
+    },
+  ],
+  relacionados: [
+    {
+      rotulo: 'Serviço',
+      titulo: 'Setup de e-commerce',
+      texto:
+        'Depois do diagnóstico, o Setup estrutura a operação: um canal ajustado ou a loja completa, integrada aos marketplaces.',
+      caminho: 'servicos/setup-de-ecommerce/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender no Mercado Livre',
+      texto:
+        'Como funciona vender no maior marketplace do país, os erros comuns do canal e o que a STROZZI faz na prática.',
+      caminho: 'marketplaces/mercado-livre/',
+    },
+    {
+      rotulo: 'Serviço',
+      titulo: 'Acompanhamento e consultoria',
+      texto:
+        'Para quem já tem estrutura e quer rotina e indicador todo mês, com apoio por hora ou mensal.',
+      caminho: 'servicos/acompanhamento-e-consultoria/',
+    },
+  ],
+  servicoSchema: {
+    nome: 'Diagnóstico Express de e-commerce',
+    descricao:
+      'Duas horas para analisar o cenário e os anúncios, saindo com um plano de próximos passos em ordem de prioridade.',
+    precoMinimo: 340,
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento. Se você não sabe qual é o próximo passo, o primeiro é uma conversa de 15 minutos, sem custo, para eu entender o seu momento e te dizer se o diagnóstico faz sentido, inclusive se não for comigo.',
+};
+---
+<PaginaInterna dados={dados} />

@@ -1,0 +1,272 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from './Header.astro';
+import CtaFinal from './CtaFinal.astro';
+import Rodape from './Rodape.astro';
+import {
+  AGENDA_URL,
+  BASE,
+  SITE_URL,
+  linkInterno,
+  linkWhats,
+  type DadosPaginaInterna,
+} from '../dados/paginas';
+
+interface Props {
+  dados: DadosPaginaInterna;
+}
+const { dados } = Astro.props;
+const whats = linkWhats(dados.mensagemWhats);
+const urlPagina = `${SITE_URL}${dados.caminho}`;
+
+const servico: Record<string, unknown> = {
+  '@type': 'Service',
+  '@id': `${urlPagina}#servico`,
+  name: dados.servicoSchema.nome,
+  description: dados.servicoSchema.descricao,
+  url: urlPagina,
+  provider: { '@id': `${SITE_URL}#organizacao` },
+  areaServed: { '@type': 'Country', name: 'Brasil' },
+  availableLanguage: 'pt-BR',
+};
+if (dados.servicoSchema.precoMinimo) {
+  servico.offers = {
+    '@type': 'Offer',
+    priceSpecification: dados.servicoSchema.unidade
+      ? {
+          '@type': 'UnitPriceSpecification',
+          minPrice: dados.servicoSchema.precoMinimo,
+          priceCurrency: 'BRL',
+          unitText: dados.servicoSchema.unidade,
+        }
+      : {
+          '@type': 'PriceSpecification',
+          minPrice: dados.servicoSchema.precoMinimo,
+          priceCurrency: 'BRL',
+        },
+  };
+}
+
+const dadosEstruturados = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE_URL}#organizacao`,
+      name: 'STROZZI',
+      alternateName: 'STROZZI Gestão Estratégica de E-commerce',
+      url: SITE_URL,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${SITE_URL}apple-touch-icon.png`,
+        width: 180,
+        height: 180,
+      },
+      slogan: 'Estratégia, operação e crescimento para o seu e-commerce.',
+      founder: {
+        '@type': 'Person',
+        '@id': `${SITE_URL}#juliano`,
+        name: 'Juliano Strozzi',
+        jobTitle: 'Fundador e consultor de e-commerce',
+      },
+      contactPoint: {
+        '@type': 'ContactPoint',
+        telephone: '+55-27-99269-3208',
+        contactType: 'customer service',
+        url: 'https://wa.me/5527992693208',
+        areaServed: 'BR',
+        availableLanguage: 'pt-BR',
+      },
+      sameAs: [
+        'https://www.instagram.com/strozzi.ecommerce/',
+        'https://www.facebook.com/profile.php?id=61596846504390',
+      ],
+    },
+    {
+      '@type': 'WebPage',
+      '@id': `${urlPagina}#pagina`,
+      url: urlPagina,
+      name: dados.tituloSeo,
+      description: dados.descricaoSeo,
+      inLanguage: 'pt-BR',
+      isPartOf: { '@id': `${SITE_URL}#site` },
+      about: { '@id': `${urlPagina}#servico` },
+      breadcrumb: { '@id': `${urlPagina}#trilha` },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${urlPagina}#trilha`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Início', item: SITE_URL },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: dados.secaoRotulo,
+          item: `${SITE_URL}${dados.secao}/`,
+        },
+        { '@type': 'ListItem', position: 3, name: dados.nomeCurto, item: urlPagina },
+      ],
+    },
+    servico,
+    {
+      '@type': 'FAQPage',
+      '@id': `${urlPagina}#perguntas`,
+      inLanguage: 'pt-BR',
+      mainEntity: dados.faq.map((item) => ({
+        '@type': 'Question',
+        name: item.pergunta,
+        acceptedAnswer: { '@type': 'Answer', text: item.resposta },
+      })),
+    },
+  ],
+};
+---
+<Base
+  titulo={dados.tituloSeo}
+  descricao={dados.descricaoSeo}
+  caminho={dados.caminho}
+  ogDescricao={dados.descricaoSeo}
+  twitterDescricao={dados.descricaoSeo}
+  prefixo={BASE}
+  preloadFoto={false}
+  dadosEstruturados={dadosEstruturados}
+>
+  <Header prefixo={BASE} raiz={BASE} whatsHref={whats} secaoAtual={dados.secao} />
+  <main id="conteudo">
+    <section class="p-hero on-dark">
+      <div class="in">
+        <nav class="trilha" aria-label="Trilha de navegação">
+          <a href={BASE}>Início</a><span aria-hidden="true">/</span><a href={linkInterno(`${dados.secao}/`)}>{dados.secaoRotulo}</a><span aria-hidden="true">/</span><span aria-current="page">{dados.nomeCurto}</span>
+        </nav>
+        <p class="eyebrow">{dados.eyebrow}</p>
+        <h1>{dados.h1}</h1>
+        <p class="lead">{dados.lead}</p>
+        <div class="ctas">
+          <a class="btn" href={AGENDA_URL} target="_blank" rel="noopener">Agendar conversa gratuita de 15 min<span class="sr"> (abre em nova aba)</span></a>
+          <a class="link" href={whats} target="_blank" rel="noopener">Prefere o WhatsApp? Chama aqui<span class="sr"> (abre em nova aba)</span></a>
+        </div>
+        <p class="micro">Primeira conversa de 15 minutos, sem custo. Você conta o momento do seu negócio; eu indico o caminho.</p>
+        <p class="proof"><b>10+ anos</b> de e-commerce e marketplaces · <b>800+ anúncios</b> gerenciados · <b>5 marketplaces</b> + loja própria</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="in">
+        <div class="head rv">
+          <p class="eyebrow">O que é</p>
+          <h2>{dados.contextoTitulo}</h2>
+        </div>
+        <div class="p-texto rv">
+          {dados.contexto.map((paragrafo) => <p set:html={paragrafo} />)}
+        </div>
+        <h3 class="p-sub">{dados.paraQuemTitulo}</h3>
+        <div class="paths">
+          {dados.paraQuem.map((cartao) => (
+            <article class="path rv"><h3>{cartao.titulo}</h3><p>{cartao.texto}</p></article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <div class="head rv">
+          <p class="eyebrow">Na prática</p>
+          <h2>{dados.comoFuncionaTitulo}</h2>
+          <p class="lead">{dados.comoFuncionaLead}</p>
+        </div>
+        <div class="steps">
+          {dados.passos.map((passo, indice) => (
+            <article class="step rv">
+              <div class="step-top"><span class="n">{indice + 1}/{dados.passos.length}</span>{passo.quando && <span class="when">{passo.quando}</span>}</div>
+              <h3>{passo.titulo}</h3>
+              <p>{passo.texto}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="in">
+        <div class="head rv">
+          <p class="eyebrow">Erros comuns</p>
+          <h2>{dados.errosTitulo}</h2>
+        </div>
+        <div class="think">
+          {dados.erros.map((erro) => (
+            <article class="tk rv"><h3>{erro.titulo}</h3><p>{erro.texto}</p></article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band soft">
+      <div class="in">
+        <div class="head rv">
+          <p class="eyebrow">O que a STROZZI faz</p>
+          <h2>{dados.strozziTitulo}</h2>
+        </div>
+        <div class="p-duas">
+          <div class="rv">
+            <p class="p-intro">{dados.strozziTexto}</p>
+            <ul class="check">
+              {dados.strozziItens.map((item) => <li>{item}</li>)}
+            </ul>
+            <p class="p-nota">Você fala direto com quem executa, do planejamento ao pós-venda. Não prometo resultado: meu trabalho é estrutura, rotina e indicador para você decidir com números.</p>
+          </div>
+          <article class="card rv">
+            <h3>{dados.nomeCurto}</h3>
+            <p class="price"><span class="from">{dados.preco.rotulo}</span><span class="val">{dados.preco.valor}</span></p>
+            <p>{dados.preco.nota}</p>
+            <a class="btn" href={AGENDA_URL} target="_blank" rel="noopener">Agendar conversa gratuita de 15 min<span class="sr"> (abre em nova aba)</span></a>
+            <a class="link more" href={whats} target="_blank" rel="noopener">ou chama no WhatsApp: (27) 99269-3208<span class="sr"> (abre em nova aba)</span></a>
+            <p class="micro">Atendimento online para todo o Brasil, de segunda a sexta, das 9h às 18h, e sábado, das 9h às 12h.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="perguntas">
+      <div class="in">
+        <div class="head rv">
+          <p class="eyebrow">Perguntas</p>
+          <h2>{dados.faqTitulo}</h2>
+        </div>
+        <div class="faq">
+          {dados.faq.map((item) => (
+            <details><summary>{item.pergunta}</summary><p>{item.resposta}</p></details>
+          ))}
+        </div>
+        <p class="faq-close">Ficou outra dúvida? <a class="link" href={whats} target="_blank" rel="noopener">Chama no WhatsApp<span class="sr"> (abre em nova aba)</span></a> e pergunta direto.</p>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <div class="head rv">
+          <p class="eyebrow">Continue por aqui</p>
+          <h2>Páginas relacionadas</h2>
+        </div>
+        <div class="think">
+          {dados.relacionados.map((item) => (
+            <article class="tk rv">
+              <p class="k">{item.rotulo}</p>
+              <h3>{item.titulo}</h3>
+              <p>{item.texto}</p>
+              <a class="link" href={linkInterno(item.caminho)}>Ver a página</a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <CtaFinal prefixo={BASE} whatsHref={whats} texto={dados.ctaTexto} />
+  </main>
+  <Rodape prefixo={BASE} raiz={BASE} whatsHref={whats} />
+</Base>
+<script>
+  import '../scripts/interacoes';
+  import '../scripts/medicao';
+  import '../scripts/terceiros';
+</script>

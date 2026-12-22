@@ -1,19 +1,30 @@
+---
+import { linkWhats } from '../dados/paginas';
+
+/* Triagem guiada em 3 passos (src/scripts/triagem.ts). Sem JavaScript,
+   ficam os três caminhos do noscript, como no aprovado. Quem não quer
+   responder tem o atalho direto para o WhatsApp logo abaixo do cartão. */
+const whatsDireto = linkWhats(
+  'Oi Juliano, prefiro falar direto: quero agendar a conversa gratuita de 15 minutos.',
+);
+---
 <!-- 2 · Triagem -->
 <section class="band" id="momento">
   <div class="in">
     <div class="head rv">
       <p class="eyebrow">Triagem</p>
       <h2>Qual é o seu momento?</h2>
-      <p class="lead">Responda duas perguntas e eu te mostro o caminho que faz sentido. A conversa já começa com a sua situação, sem você precisar explicar do zero.</p>
+      <p class="lead">Responda três perguntas rápidas e eu te mostro o caminho que faz sentido. A conversa já começa com a sua situação, sem você precisar explicar do zero.</p>
     </div>
     <div class="triage" id="triagem" hidden>
       <div class="tcard" id="tcard"></div>
       <p class="tmicro">Nada disso é compromisso: a conversa de 15 minutos é gratuita e serve para confirmar se esse caminho faz sentido para o seu caso.</p>
+      <p class="tpular">Prefere não responder agora? <a class="link" data-medicao-origem="triagem-pular" href={whatsDireto} target="_blank" rel="noopener">Chamar direto no WhatsApp<span class="sr"> (abre em nova aba)</span></a></p>
     </div>
     <noscript>
       <div class="paths">
         <article class="path"><h3>Ainda não vendo online</h3><p>Tenho um comércio ou produtos e quero começar a vender pela internet, mas preciso saber por onde ir.</p><ul><li>Não sei por onde começar</li><li>Tenho medo de investir e não vender</li><li>Não entendo as regras e as taxas dos marketplaces</li></ul><a class="link" href="https://wa.me/5527992693208?text=Oi%20Juliano%2C%20fiz%20a%20triagem%20no%20seu%20site%3A%20ainda%20n%C3%A3o%20vendo%20online%20e%20o%20que%20mais%20pesa%20%C3%A9%20come%C3%A7ar%20do%20jeito%20certo%2C%20sem%20gastar%20na%20ordem%20errada.%20Quero%20agendar%20a%20conversa%20gratuita%20de%2015%20minutos." target="_blank" rel="noopener">Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a></article>
-        <article class="path"><h3>Já vendo e quero melhorar</h3><p>Minha loja ou meus anúncios já existem e preciso de ordem nos processos, no catálogo, no estoque e nos pedidos.</p><ul><li>Pedidos, envios e reputação desorganizados</li><li>Produtos e estoque espalhados, com retrabalho</li><li>Falta tempo para cuidar de tudo sozinho</li></ul><a class="link" href="https://wa.me/5527992693208?text=Oi%20Juliano%2C%20fiz%20a%20triagem%20no%20seu%20site%3A%20j%C3%A1%20vendo%2C%20mas%20a%20opera%C3%A7%C3%A3o%20est%C3%A1%20travada%2C%20e%20o%20que%20mais%20pesa%20%C3%A9%20a%20opera%C3%A7%C3%A3o%20bagun%C3%A7ada%20%E2%80%94%20cat%C3%A1logo%2C%20estoque%20e%20pedidos%20espalhados.%20Quero%20agendar%20a%20conversa%20gratuita%20de%2015%20minutos." target="_blank" rel="noopener">Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a></article>
+        <article class="path"><h3>Já vendo e quero melhorar</h3><p>Minha loja ou meus anúncios já existem e preciso de ordem nos processos, no catálogo, no estoque e nos pedidos.</p><ul><li>Pedidos, envios e reputação desorganizados</li><li>Produtos e estoque espalhados, com retrabalho</li><li>Falta tempo para cuidar de tudo sozinho</li></ul><a class="link" href="https://wa.me/5527992693208?text=Oi%20Juliano%2C%20fiz%20a%20triagem%20no%20seu%20site%3A%20j%C3%A1%20vendo%2C%20mas%20a%20opera%C3%A7%C3%A3o%20est%C3%A1%20travada%2C%20e%20o%20que%20mais%20pesa%20%C3%A9%20a%20opera%C3%A7%C3%A3o%20bagun%C3%A7ada%3A%20cat%C3%A1logo%2C%20estoque%20e%20pedidos%20espalhados.%20Quero%20agendar%20a%20conversa%20gratuita%20de%2015%20minutos." target="_blank" rel="noopener">Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a></article>
         <article class="path"><h3>Quero aumentar as vendas</h3><p>Já vendo, mas quero vender mais, com anúncios melhores, mais conversão e novos canais.</p><ul><li>Anúncios que não convertem</li><li>Dependo de uma ou duas vitrines</li><li>Decido no feeling, sem indicadores</li></ul><a class="link" href="https://wa.me/5527992693208?text=Oi%20Juliano%2C%20fiz%20a%20triagem%20no%20seu%20site%3A%20vendo%20em%201%20ou%202%20canais%20e%20o%20que%20mais%20pesa%20%C3%A9%20an%C3%BAncio%20que%20n%C3%A3o%20aparece%20nem%20converte.%20Quero%20agendar%20a%20conversa%20gratuita%20de%2015%20minutos." target="_blank" rel="noopener">Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a></article>
       </div>
     </noscript>

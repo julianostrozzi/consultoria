@@ -1,0 +1,175 @@
+---
+import PaginaInterna from '../../components/PaginaInterna.astro';
+import type { DadosPaginaInterna } from '../../dados/paginas';
+
+const dados: DadosPaginaInterna = {
+  caminho: 'marketplaces/loja-propria/',
+  secao: 'marketplaces',
+  secaoRotulo: 'Marketplaces',
+  nomeCurto: 'Loja própria',
+  tituloSeo: 'Consultoria para loja virtual própria | STROZZI',
+  descricaoSeo:
+    'Consultoria para criar ou estruturar sua loja virtual própria: plataforma, catálogo, pagamento, envio e integração com marketplaces. Fale com a STROZZI.',
+  eyebrow: 'Canal próprio · Loja virtual',
+  h1: 'Consultoria para loja virtual própria que vende',
+  lead: 'Na loja própria, a vitrine, o cliente e as regras são seus. Em troca, a visita não vem sozinha: plataforma, catálogo, pagamento, envio e confiança precisam estar estruturados para transformar visita em pedido.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página sobre loja virtual própria e quero agendar a conversa gratuita de 15 minutos.',
+  contextoTitulo: 'Como funciona ter uma loja virtual própria',
+  contexto: [
+    'A loja própria é o canal em que você manda nas regras: layout, preço, política de troca, forma de pagamento e relacionamento com o cliente são seus, sem taxa de venda de marketplace sobre cada pedido. É também o canal que guarda a sua base de clientes para vender de novo.',
+    'A contrapartida é a visita. No marketplace, a procura já existe; na loja própria, trazer o cliente é trabalho seu, com conteúdo, presença nos canais em que o seu público está e relacionamento com quem já comprou. Loja bonita sem visita é vitrine em rua vazia.',
+    'Por isso loja própria e marketplace costumam andar juntos: o marketplace traz procura e valida a venda, a loja própria constrói marca, base de clientes e venda recorrente. Com estoque e pedidos centralizados em um sistema, os canais trabalham juntos sem retrabalho.',
+  ],
+  paraQuemTitulo: 'Para quem faz sentido',
+  paraQuem: [
+    {
+      titulo: 'Já vendo em marketplace',
+      texto:
+        'Você validou a venda online e quer um canal seu, com a sua marca e a sua base de clientes, sem depender só das regras dos marketplaces.',
+    },
+    {
+      titulo: 'Tenho loja física e clientes fiéis',
+      texto:
+        'Sua clientela já confia na marca. A loja virtual leva esse relacionamento para o online, com catálogo, pagamento e envio organizados.',
+    },
+    {
+      titulo: 'Minha loja existe e não vende',
+      texto:
+        'A loja está no ar, mas o pedido não vem. Normalmente o problema está em catálogo, confiança, frete, pagamento ou falta de visita qualificada.',
+    },
+  ],
+  comoFuncionaTitulo: 'Como a STROZZI estrutura sua loja própria',
+  comoFuncionaLead:
+    'O trabalho segue o método da casa: diagnosticar, estruturar, lançar e otimizar. No Setup Completo, o plano típico é de 30 dias.',
+  passos: [
+    {
+      titulo: 'Diagnosticar',
+      texto:
+        'Entendo seus produtos, seu público e os canais em que você já vende. Definimos plataforma, catálogo inicial e o papel da loja própria na sua operação.',
+      quando: 'Semana 1',
+    },
+    {
+      titulo: 'Estruturar',
+      texto:
+        'Loja configurada com layout e categorias, meios de pagamento e regras de envio definidos, e estoque centralizado no sistema que você já usa.',
+      quando: 'Semana 2',
+    },
+    {
+      titulo: 'Lançar',
+      texto:
+        'Cadastro inicial de produtos com foto, descrição e ficha completas, políticas de troca e devolução claras e integração com os marketplaces.',
+      quando: 'Semanas 3 e 4',
+    },
+    {
+      titulo: 'Otimizar',
+      texto:
+        'Leitura de visita, conversão e ticket médio para ajustar catálogo, página de produto e condições de compra. Decisão com número, não no feeling.',
+      quando: 'Depois do lançamento',
+    },
+  ],
+  errosTitulo: 'Erros comuns de quem abre loja própria',
+  erros: [
+    {
+      titulo: 'Abrir a loja e esperar visita',
+      texto:
+        'Colocar a loja no ar sem plano para trazer cliente. Diferente do marketplace, a procura não está lá esperando: visita se constrói.',
+    },
+    {
+      titulo: 'Catálogo copiado do marketplace',
+      texto:
+        'Reaproveitar título e descrição feitos para busca de marketplace. Na loja própria, a página do produto precisa vender a marca e responder a dúvida.',
+    },
+    {
+      titulo: 'Frete caro e sem regra',
+      texto:
+        'Frete calculado de qualquer jeito, descoberto só no fechamento da compra. É um dos maiores motivos de carrinho abandonado.',
+    },
+    {
+      titulo: 'Pagamento complicado',
+      texto:
+        'Poucas formas de pagamento e fechamento de compra longo e confuso, principalmente no celular, onde a maior parte da visita acontece.',
+    },
+    {
+      titulo: 'Loja sem sinais de confiança',
+      texto:
+        'Sem política de troca clara, sem contato visível e sem informação da empresa. O cliente não conhece a loja e desiste antes de pagar.',
+    },
+    {
+      titulo: 'Estoque separado dos marketplaces',
+      texto:
+        'Loja própria com estoque próprio, atualizado na mão. A venda duplicada vira cancelamento em algum canal e dor de cabeça em todos.',
+    },
+  ],
+  strozziTitulo: 'O que a STROZZI faz na sua loja própria',
+  strozziTexto:
+    'Sou Juliano Strozzi, consultor de e-commerce com mais de 10 anos estruturando operações do zero e mais de 800 anúncios gerenciados. Na loja própria, meu trabalho é deixar plataforma, catálogo e rotina prontos para converter a visita que você constrói.',
+  strozziItens: [
+    'Escolha e configuração da plataforma conforme o seu momento',
+    'Layout e categorias pensados para o cliente encontrar e comprar',
+    'Cadastro inicial de até 25 produtos no Setup Completo',
+    'Meios de pagamento e regras de envio configurados',
+    'Políticas de troca, devolução e contato claras na loja',
+    'Integração com marketplaces e sistema, com estoque centralizado',
+  ],
+  preco: {
+    rotulo: 'comece pelo diagnóstico, a partir de',
+    valor: 'R$ 340',
+    nota: 'O Diagnóstico Express, a partir de R$ 340, analisa seu cenário e entrega o plano em ordem de prioridade. O Setup da loja, parcial ou completo, é sob consulta, conforme canais, catálogo e integrações.',
+  },
+  faqTitulo: 'Perguntas sobre loja virtual própria',
+  faq: [
+    {
+      pergunta: 'Loja própria ou marketplace: por onde começo?',
+      resposta:
+        'Depende do seu momento. O marketplace traz procura pronta e valida a venda; a loja própria constrói marca e base de clientes. Para muita empresa, o caminho é começar validando e somar a loja própria com a operação já rodando. O diagnóstico define essa ordem para o seu caso.',
+    },
+    {
+      pergunta: 'Quanto custa ter uma loja virtual própria?',
+      resposta:
+        'Além do projeto de estruturação, a loja tem custos recorrentes de plataforma, meios de pagamento e envio, que variam conforme o tamanho da operação. No diagnóstico, eu monto essa conta com você antes de qualquer investimento maior.',
+    },
+    {
+      pergunta: 'Minha loja já existe e não vende. Você avalia?',
+      resposta:
+        'Avalio. No diagnóstico, olho catálogo, página de produto, frete, pagamento, confiança e visita, e entrego a prioridade de correção em ordem. A execução pode seguir no Setup Parcial ou no acompanhamento.',
+    },
+    {
+      pergunta: 'Você garante vendas na loja própria?',
+      resposta:
+        'Não prometo resultado. Meu trabalho é estrutura, rotina e indicador: loja pronta para converter, catálogo bem feito e números acompanhados para você decidir onde investir.',
+    },
+  ],
+  relacionados: [
+    {
+      rotulo: 'Serviço',
+      titulo: 'Setup de e-commerce',
+      texto:
+        'Loja do zero integrada aos marketplaces, ou ajuste de um canal que já existe, em plano típico de 30 dias.',
+      caminho: 'servicos/setup-de-ecommerce/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender no Mercado Livre',
+      texto:
+        'A procura pronta do maior marketplace do país, trabalhando junto com a sua loja própria.',
+      caminho: 'marketplaces/mercado-livre/',
+    },
+    {
+      rotulo: 'Serviço',
+      titulo: 'Diagnóstico Express',
+      texto:
+        'Duas horas para definir o papel da loja própria na sua operação, com plano em ordem de prioridade.',
+      caminho: 'servicos/diagnostico-express/',
+    },
+  ],
+  servicoSchema: {
+    nome: 'Consultoria para loja virtual própria',
+    descricao:
+      'Estruturação de loja virtual própria: plataforma, catálogo, pagamento, envio, políticas e integração com marketplaces.',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento, também na loja própria. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento e te dizer qual caminho faz sentido.',
+};
+---
+<PaginaInterna dados={dados} />

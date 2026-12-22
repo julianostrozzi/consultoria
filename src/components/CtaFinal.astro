@@ -1,14 +1,30 @@
+---
+import { AGENDA_URL } from '../dados/paginas';
+
+/* Sem props, sai o CTA final aprovado da home. Nas páginas internas, o texto
+   e o WhatsApp citam a página de origem. */
+interface Props {
+  prefixo?: string;
+  whatsHref?: string;
+  texto?: string;
+}
+const {
+  prefixo = '',
+  whatsHref = 'https://wa.me/5527992693208?text=Oi%20Juliano%2C%20vi%20sua%20p%C3%A1gina%20de%20consultoria%20em%20e-commerce%20e%20quero%20agendar%20a%20conversa%20gratuita%20de%2015%20minutos.',
+  texto = 'Estrutura antes de crescimento. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento e te dizer qual caminho faz sentido, inclusive se não for comigo.',
+} = Astro.props;
+---
 <!-- 11 · CTA final -->
 <section class="final on-dark" id="fechamento">
   <div class="in final-in rv">
     <div class="who">
-      <img src="img/juliano-recorte-360.webp" width="360" height="450" loading="lazy" alt="">
+      <img src={`${prefixo}img/juliano-recorte-360.webp`} width="360" height="450" loading="lazy" decoding="async" alt="">
       <p class="sig">Juliano Strozzi</p>
     </div>
-    <blockquote>Estrutura antes de crescimento. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento e te dizer qual caminho faz sentido, inclusive se não for comigo.</blockquote>
+    <blockquote>{texto}</blockquote>
     <div class="ctas">
-      <a class="btn" href="https://calendar.app.google/VEY8WR7DD1QH2AjC9" target="_blank" rel="noopener">Agendar conversa gratuita de 15 min<span class="sr"> (abre em nova aba)</span></a>
-      <a class="link" href="https://wa.me/5527992693208?text=Oi%20Juliano%2C%20vi%20sua%20p%C3%A1gina%20de%20consultoria%20em%20e-commerce%20e%20quero%20agendar%20a%20conversa%20gratuita%20de%2015%20minutos." target="_blank" rel="noopener">ou chama no WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+      <a class="btn" href={AGENDA_URL} target="_blank" rel="noopener">Agendar conversa gratuita de 15 min<span class="sr"> (abre em nova aba)</span></a>
+      <a class="link" href={whatsHref} target="_blank" rel="noopener">ou chama no WhatsApp<span class="sr"> (abre em nova aba)</span></a>
     </div>
   </div>
 </section>

@@ -1,3 +1,6 @@
+---
+import { BASE } from '../dados/paginas';
+---
 <!-- 1 · Hero -->
 <section class="hero on-dark" id="inicio">
   <div class="in hero-in">
@@ -12,7 +15,7 @@
       <p class="micro">Primeira conversa de 15 minutos, sem custo. Você conta o momento do seu negócio; eu indico o caminho.</p>
     </div>
     <figure class="hero-media">
-      <div class="ph"><img src="img/juliano-recorte-480.webp" srcset="img/juliano-recorte-360.webp 360w, img/juliano-recorte-480.webp 480w, img/juliano-recorte.webp 720w" sizes="(min-width:1000px) 400px, 120px" width="480" height="600" alt="Juliano Strozzi, consultor de e-commerce da STROZZI" fetchpriority="high"></div>
+      <div class="ph"><img src="img/juliano-recorte-480.webp" srcset="img/juliano-recorte-360.webp 360w, img/juliano-recorte-480.webp 480w, img/juliano-recorte.webp 720w" sizes="(min-width:1000px) 400px, 120px" width="480" height="600" alt="Juliano Strozzi, consultor de e-commerce da STROZZI" fetchpriority="high" decoding="async"></div>
       <figcaption>
         <p class="sig">Juliano Strozzi</p>
         <p class="role">Consultor de e-commerce · Você fala direto com quem executa</p>
@@ -26,6 +29,6 @@
 <div class="channels">
   <div class="in">
     <p class="lbl">Canais e sistemas que eu domino</p>
-    <ul class="names"><li>Mercado Livre</li><li>Amazon</li><li>Shopee</li><li>Magalu</li><li>Americanas</li><li>Loja própria</li><li>Bling</li><li>Tiny</li><li>Hubs de integração</li><li>ERP e CRM</li></ul>
+    <ul class="names"><li><a href={`${BASE}marketplaces/mercado-livre/`}>Mercado Livre</a></li><li><a href={`${BASE}marketplaces/amazon/`}>Amazon</a></li><li><a href={`${BASE}marketplaces/shopee/`}>Shopee</a></li><li><a href={`${BASE}marketplaces/magalu/`}>Magalu</a></li><li><a href={`${BASE}marketplaces/americanas/`}>Americanas</a></li><li><a href={`${BASE}marketplaces/loja-propria/`}>Loja própria</a></li><li>Bling</li><li>Tiny</li><li>Hubs de integração</li><li>ERP e CRM</li></ul>
   </div>
 </div>

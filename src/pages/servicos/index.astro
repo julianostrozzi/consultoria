@@ -1,0 +1,87 @@
+---
+import PaginaHub from '../../components/PaginaHub.astro';
+import type { DadosPaginaHub } from '../../dados/paginas';
+
+const dados: DadosPaginaHub = {
+  caminho: 'servicos/',
+  secao: 'servicos',
+  secaoRotulo: 'Serviços',
+  tituloSeo: 'Serviços de consultoria de e-commerce | STROZZI',
+  descricaoSeo:
+    'Diagnóstico Express a partir de R$ 340, Setup de e-commerce sob consulta e acompanhamento mensal a partir de R$ 765/mês. Estrutura antes de crescimento.',
+  eyebrow: 'Serviços',
+  h1: 'Serviços de consultoria de e-commerce para PMEs',
+  lead: 'Três formas de trabalhar comigo, conforme o seu momento: diagnosticar antes de investir, estruturar a operação com um Setup e seguir com acompanhamento e rotina. Você fala direto com quem executa.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página de serviços e quero agendar a conversa gratuita de 15 minutos.',
+  cartoesTitulo: 'Por onde você quer começar',
+  cartoes: [
+    {
+      rotulo: 'A partir de R$ 340',
+      titulo: 'Diagnóstico Express',
+      texto:
+        'Duas horas para analisar o seu cenário e os seus anúncios e sair com um plano de próximos passos em ordem de prioridade.',
+      caminho: 'servicos/diagnostico-express/',
+    },
+    {
+      rotulo: 'Sob consulta',
+      titulo: 'Setup de e-commerce',
+      texto:
+        'Um canal ajustado ou a operação completa, com loja virtual e marketplaces integrados, em plano típico de 30 dias.',
+      caminho: 'servicos/setup-de-ecommerce/',
+    },
+    {
+      rotulo: 'A partir de R$ 765/mês',
+      titulo: 'Acompanhamento e consultoria',
+      texto:
+        'Consultoria por hora, acompanhamento mensal com rotina e indicador e operação de marketplaces para quem não tem tempo.',
+      caminho: 'servicos/acompanhamento-e-consultoria/',
+    },
+  ],
+  escolhaTitulo: 'Qual serviço combina com o seu momento',
+  escolha: [
+    {
+      titulo: 'Não sei por onde começar',
+      texto:
+        'Comece pela conversa gratuita de 15 minutos e, fazendo sentido, pelo Diagnóstico Express. Ele define canal, catálogo inicial e ordem de prioridade antes do investimento maior.',
+    },
+    {
+      titulo: 'Preciso estruturar a operação',
+      texto:
+        'O Setup deixa loja, marketplaces, catálogo, pagamento, envio e sistema trabalhando juntos. Parcial para ajustar um canal, Completo para começar do zero.',
+    },
+    {
+      titulo: 'Já vendo e quero constância',
+      texto:
+        'O acompanhamento mensal cuida de rotina, indicador e otimização de anúncios. Se falta tempo, a operação de marketplaces assume os canais por você.',
+    },
+  ],
+  faqTitulo: 'Perguntas sobre os serviços',
+  faq: [
+    {
+      pergunta: 'Como funcionam os valores?',
+      resposta:
+        'O Diagnóstico Express parte de R$ 340, a consultoria por hora parte de R$ 170/h e o acompanhamento mensal parte de R$ 765/mês, com até cinco horas por mês. Setup e operação de marketplaces são sob consulta, conforme o tamanho da operação.',
+    },
+    {
+      pergunta: 'Preciso contratar o diagnóstico antes do Setup?',
+      resposta:
+        'O diagnóstico é a porta de entrada porque define escopo e prioridade antes do investimento maior. Na conversa gratuita de 15 minutos eu já te digo se o seu caso pede diagnóstico primeiro ou se dá para ir direto ao projeto.',
+    },
+    {
+      pergunta: 'Você garante vendas com esses serviços?',
+      resposta:
+        'Não prometo resultado. Meu trabalho é estrutura, rotina e indicador para você decidir com números: canal certo, anúncio bem feito, preço com a conta certa e pós-venda organizado.',
+    },
+  ],
+  outroHub: {
+    rotulo: 'Marketplaces',
+    titulo: 'páginas de cada marketplace',
+    texto: 'Mercado Livre, Shopee, Amazon, Magalu, Americanas e loja própria.',
+    caminho: 'marketplaces/',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento e te dizer qual serviço faz sentido, inclusive se não for comigo.',
+};
+---
+<PaginaHub dados={dados} />

@@ -1,0 +1,175 @@
+---
+import PaginaInterna from '../../components/PaginaInterna.astro';
+import type { DadosPaginaInterna } from '../../dados/paginas';
+
+const dados: DadosPaginaInterna = {
+  caminho: 'marketplaces/magalu/',
+  secao: 'marketplaces',
+  secaoRotulo: 'Marketplaces',
+  nomeCurto: 'Magalu',
+  tituloSeo: 'Consultoria para vender no Magalu | STROZZI',
+  descricaoSeo:
+    'Consultoria para vender no Magalu Marketplace: cadastro, preço, prazo, reputação e integração com a sua operação. Estruture o canal com a STROZZI.',
+  eyebrow: 'Marketplace · Magalu',
+  h1: 'Consultoria para vender no Magalu com o canal bem feito',
+  lead: 'O Magalu Marketplace coloca o seu produto na vitrine de uma das marcas mais conhecidas do varejo brasileiro. Para aproveitar o canal, cadastro, preço, prazo e reputação precisam estar no mesmo padrão que o cliente espera da marca.',
+  mensagemWhats:
+    'Oi Juliano, vi sua página sobre vender no Magalu e quero agendar a conversa gratuita de 15 minutos.',
+  contextoTitulo: 'Como funciona vender no Magalu',
+  contexto: [
+    'No Magalu Marketplace, você vende dentro da loja online do Magalu, aproveitando a procura e a confiança que a marca já tem. O cliente encontra o seu produto na busca do site e do aplicativo, compara com outras ofertas e decide olhando preço, prazo de entrega, avaliação e clareza do anúncio.',
+    'Como a vitrine carrega o nome do Magalu, o padrão de atendimento esperado é alto: cadastro completo, prazo cumprido e pós-venda que resolve. Conta descuidada perde posição no canal e pode ter a venda limitada, como acontece nos marketplaces em geral.',
+    'O custo de vender soma a taxa de venda de cada pedido e os custos da forma de entrega escolhida entre as opções do canal. Confira a tabela vigente do canal antes de precificar, e monte o preço com todos os custos da operação na conta.',
+  ],
+  paraQuemTitulo: 'Para quem faz sentido',
+  paraQuem: [
+    {
+      titulo: 'Quero somar um canal forte',
+      texto:
+        'Você já vende em outro marketplace ou na loja própria e quer a vitrine do Magalu como canal adicional, com estoque e pedidos centralizados para não virar retrabalho.',
+    },
+    {
+      titulo: 'Produto que combina com a vitrine',
+      texto:
+        'Itens de casa, eletro, tecnologia, beleza e outras categorias de varejo encontram procura no canal. O diagnóstico mostra quais produtos seus têm preço e envio para competir ali.',
+    },
+    {
+      titulo: 'Já vendo e o canal está parado',
+      texto:
+        'A conta existe, mas o cadastro é fraco, o preço não foi revisto e a reputação não acompanha. A análise aponta o que corrigir primeiro para o canal voltar a girar.',
+    },
+  ],
+  comoFuncionaTitulo: 'Como a STROZZI estrutura sua venda no canal',
+  comoFuncionaLead:
+    'O trabalho segue o método da casa: diagnosticar, estruturar, lançar e otimizar, adaptado às regras do Magalu Marketplace.',
+  passos: [
+    {
+      titulo: 'Diagnosticar',
+      texto:
+        'Olho seus produtos, seus preços e a concorrência direta no canal. Definimos o catálogo de entrada e a conta de preço com taxa e entrega incluídas.',
+      quando: 'Semana 1',
+    },
+    {
+      titulo: 'Estruturar',
+      texto:
+        'Conta configurada, forma de entrega definida entre as opções do canal e estoque centralizado no sistema, com Bling, Tiny ou hub de integração.',
+      quando: 'Semana 2',
+    },
+    {
+      titulo: 'Lançar',
+      texto:
+        'Cadastros completos, com título claro, imagens revisadas e ficha técnica preenchida. Prazo prometido alinhado com a sua rotina real de separação e envio.',
+      quando: 'Semanas 3 e 4',
+    },
+    {
+      titulo: 'Otimizar',
+      texto:
+        'Acompanhamento de reputação, avaliações e indicadores de venda do canal. Ajuste de cadastro e preço com número, sem copiar a estratégia de outro marketplace.',
+      quando: 'Depois do lançamento',
+    },
+  ],
+  errosTitulo: 'Erros comuns de quem vende no Magalu',
+  erros: [
+    {
+      titulo: 'Copiar o anúncio de outro canal',
+      texto:
+        'Reaproveitar título, foto e preço de outro marketplace sem adaptar. Cada canal tem busca, regra e cliente próprios; cópia costuma performar mal.',
+    },
+    {
+      titulo: 'Cadastro incompleto',
+      texto:
+        'Ficha técnica vazia e poucas imagens. O produto aparece mal na busca do Magalu e não responde a dúvida de quem está comparando.',
+    },
+    {
+      titulo: 'Preço sem a conta do canal',
+      texto:
+        'Precificar sem somar taxa de venda e custo de entrega. Confira a tabela vigente do canal e refaça a conta antes de publicar a oferta.',
+    },
+    {
+      titulo: 'Prazo que a rotina não cumpre',
+      texto:
+        'Prometer entrega rápida sem estrutura de separação e postagem. Atraso vira reclamação, avaliação ruim e perda de posição no canal.',
+    },
+    {
+      titulo: 'Estoque separado do resto',
+      texto:
+        'O Magalu com um estoque próprio, atualizado na mão, enquanto os outros canais vendem o mesmo produto. Cancelamento é questão de tempo.',
+    },
+    {
+      titulo: 'Pós-venda esquecido',
+      texto:
+        'Troca e devolução sem processo definido. Na vitrine de uma marca forte, o cliente espera resolução rápida, e a sua reputação paga a conta.',
+    },
+  ],
+  strozziTitulo: 'O que a STROZZI faz no seu Magalu',
+  strozziTexto:
+    'Sou Juliano Strozzi, consultor de e-commerce com mais de 10 anos de experiência e mais de 800 anúncios gerenciados em marketplaces e lojas próprias. No Magalu, meu trabalho é cadastro, preço e rotina no padrão que a vitrine pede.',
+  strozziItens: [
+    'Escolha dos produtos que têm preço e envio para o canal',
+    'Cadastro completo, com título, imagens e ficha técnica revisados',
+    'Preço montado com taxa de venda e custo de entrega na conta',
+    'Forma de entrega definida entre as opções do canal',
+    'Estoque e pedidos centralizados com Bling, Tiny ou hub',
+    'Acompanhamento de reputação, avaliações e indicadores',
+  ],
+  preco: {
+    rotulo: 'comece pelo diagnóstico, a partir de',
+    valor: 'R$ 340',
+    nota: 'O Diagnóstico Express, a partir de R$ 340, analisa seu cenário e seus anúncios e entrega o plano em ordem de prioridade. Setup e operação de marketplaces são sob consulta, conforme o tamanho da operação.',
+  },
+  faqTitulo: 'Perguntas sobre vender no Magalu',
+  faq: [
+    {
+      pergunta: 'Vale a pena vender no Magalu além de outros marketplaces?',
+      resposta:
+        'Para muita operação, sim: é uma vitrine forte e um canal a mais reduz a dependência de uma única plataforma. O cuidado é entrar com catálogo escolhido, preço com a conta certa e estoque centralizado.',
+    },
+    {
+      pergunta: 'Quanto custa vender no Magalu Marketplace?',
+      resposta:
+        'O custo soma a taxa de venda de cada pedido e os custos da forma de entrega escolhida. Como as condições mudam, confira a tabela vigente do canal antes de precificar e de publicar suas ofertas.',
+    },
+    {
+      pergunta: 'Você cuida da integração com meu sistema?',
+      resposta:
+        'Sim. Trabalho com Bling, Tiny, hubs de integração, ERP e CRM, centralizando catálogo, estoque e pedidos para o Magalu conversar com o resto da sua operação.',
+    },
+    {
+      pergunta: 'Você garante vendas no Magalu?',
+      resposta:
+        'Não prometo resultado. Meu trabalho é estrutura, rotina e indicador: cadastro completo, preço com a conta certa, prazo cumprido e reputação cuidada, para você decidir com números.',
+    },
+  ],
+  relacionados: [
+    {
+      rotulo: 'Serviço',
+      titulo: 'Diagnóstico Express',
+      texto:
+        'Duas horas para analisar quais produtos seus combinam com o Magalu, com plano em ordem de prioridade.',
+      caminho: 'servicos/diagnostico-express/',
+    },
+    {
+      rotulo: 'Marketplace',
+      titulo: 'Vender na Americanas',
+      texto:
+        'Outra vitrine de varejo conhecido: cadastro, prazo e reputação na rotina de quem vende na Americanas.',
+      caminho: 'marketplaces/americanas/',
+    },
+    {
+      rotulo: 'Serviço',
+      titulo: 'Setup de e-commerce',
+      texto:
+        'Loja e marketplaces estruturados e integrados, com estoque e pedidos centralizados no sistema.',
+      caminho: 'servicos/setup-de-ecommerce/',
+    },
+  ],
+  servicoSchema: {
+    nome: 'Consultoria para vender no Magalu',
+    descricao:
+      'Estruturação e otimização da venda no Magalu Marketplace: cadastro, preço, prazo, reputação e integração com a operação.',
+  },
+  ctaTexto:
+    'Estrutura antes de crescimento, também no Magalu. O primeiro passo é uma conversa de 15 minutos, sem custo, para eu entender o seu momento no canal e te dizer qual caminho faz sentido.',
+};
+---
+<PaginaInterna dados={dados} />
