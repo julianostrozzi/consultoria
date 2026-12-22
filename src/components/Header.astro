@@ -26,6 +26,54 @@ const {
     <div class="nav-ctas">
       <a class="nav-wa" href={whatsHref} target="_blank" rel="noopener">WhatsApp<span class="sr"> (abre em nova aba)</span></a>
       <a class="btn" href={AGENDA_URL} target="_blank" rel="noopener">Agendar 15 min<span class="sr"> (abre em nova aba)</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu">
+        <span class="menu-ico" aria-hidden="true"><span></span><span></span><span></span></span>
+        Menu
+      </button>
     </div>
   </nav>
+  <div class="menu-mobile" id="menu-mobile" hidden>
+    <nav aria-label="Menu">
+      <a href={`${raiz}#momento`}>Momento</a>
+      <a href={`${raiz}#metodo`}>Método</a>
+      <a href={`${raiz}#pacotes`}>Pacotes</a>
+      <a href={`${BASE}servicos/`} aria-current={secaoAtual === 'servicos' ? 'page' : undefined}>Serviços</a>
+      <a href={`${BASE}marketplaces/`} aria-current={secaoAtual === 'marketplaces' ? 'page' : undefined}>Marketplaces</a>
+      <a href={`${raiz}#sobre`}>Quem sou</a>
+      <a href={`${raiz}#perguntas`}>Perguntas</a>
+      <a class="menu-wa" href={whatsHref} target="_blank" rel="noopener">Chamar no WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+      <a class="menu-agendar" href={AGENDA_URL} target="_blank" rel="noopener">Agendar conversa gratuita de 15 min<span class="sr"> (abre em nova aba)</span></a>
+    </nav>
+  </div>
 </header>
+<script is:inline>
+  (function () {
+    var btn = document.querySelector('.menu-btn');
+    var painel = document.getElementById('menu-mobile');
+    if (!btn || !painel) return;
+    function fechar(devolverFoco) {
+      painel.hidden = true;
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-label', 'Abrir menu');
+      if (devolverFoco) btn.focus();
+    }
+    btn.addEventListener('click', function () {
+      if (painel.hidden) {
+        painel.hidden = false;
+        btn.setAttribute('aria-expanded', 'true');
+        btn.setAttribute('aria-label', 'Fechar menu');
+      } else {
+        fechar(false);
+      }
+    });
+    painel.addEventListener('click', function (e) {
+      if (e.target.closest('a')) fechar(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !painel.hidden) fechar(true);
+    });
+    window.matchMedia('(min-width:1150px)').addEventListener('change', function (e) {
+      if (e.matches) fechar(false);
+    });
+  })();
+</script>
