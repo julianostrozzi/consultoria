@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.astro/
+capturas/
+public/fontes/*.woff2
+public/img/*.webp
+public/og.jpg
+public/apple-touch-icon.png

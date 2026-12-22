@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://julianostrozzi.github.io/consultoria/sitemap-index.xml
